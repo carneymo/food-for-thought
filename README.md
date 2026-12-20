@@ -3,8 +3,8 @@
 We've made information extraordinarily easy to produce. How hard is it to digest?
 
 <picture>
-  <source media="(max-width: 600px)" srcset="docs/assets/real-quick-mobile.svg">
-  <img src="docs/assets/real-quick.svg" width="100%" alt="Can you look at this real quick? Each cube represents 10 cognitive calories. Purple shows orientation, teal reading, and orange analysis. A team update takes 50, a strategy brief 150, and a research paper 300 in these examples.">
+  <source media="(max-width: 600px)" srcset="docs/assets/cognitive-effort-mobile-2b8b7c0e.svg">
+  <img src="docs/assets/cognitive-effort-33d95179.svg" width="100%" alt="Can you look at this real quick? Each square represents 10 cognitive calories spent getting oriented, reading or analyzing. A team update costs 50 and a strategy brief 150. At 300 each, a research paper changes the design while another unsolicited Claude artifact leaves us needing a meeting.">
 </picture>
 
 [**Cognitive Nutrition**](docs/philosophy.md) explores how people absorb information, exercise judgment and sustain demanding work. Its first practical application is [Healthy Artifacts](skills/healthy-artifacts/README.md), a Claude skill that helps readers decide where to spend their attention.
