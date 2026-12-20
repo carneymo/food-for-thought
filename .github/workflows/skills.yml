@@ -1,4 +1,4 @@
-name: Test and release skills
+name: Test and release skills and plugin
 on:
   push:
     branches: [master]
@@ -34,15 +34,29 @@ jobs:
         with:
           name: tested-skills
           path: dist
-      - name: Publish new versions
+      - name: Publish missing release assets
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          for asset in dist/*.zip; do
-            name=$(basename "$asset" .zip)
-            version=$(cat "skills/$name/VERSION")
+          for version_file in skills/*/VERSION; do
+            name=$(basename "$(dirname "$version_file")")
+            version=$(cat "$version_file")
             tag="$name-v$version"
-            if gh release view "$tag" >/dev/null 2>&1; then continue; fi
-            gh release create "$tag" "$asset" --target "$GITHUB_SHA" --title "$name v$version" --notes "Download $name.zip for Claude. See skills/$name/README.md for usage."
+            assets=("dist/$name.zip")
+            notes="Download $name.zip to install the standalone skill."
+            if [[ "$name" == "healthy-artifacts" ]]; then
+              assets+=("dist/food-for-thought.zip")
+              notes="Upload food-for-thought.zip for the complete plugin or healthy-artifacts.zip for the standalone skill. Choose one."
+            fi
+            if existing=$(gh release view "$tag" --json assets --jq '.assets[].name'); then
+              for asset in "${assets[@]}"; do
+                if ! grep -Fxq "$(basename "$asset")" <<< "$existing"; then
+                  gh release upload "$tag" "$asset"
+                fi
+              done
+            else
+              gh release create "$tag" "${assets[@]}" --target "$GITHUB_SHA" --title "$name v$version" --notes "$notes"
+            fi
+            gh release view "$tag" --json assets --jq '.assets[] | [.name, .size, .state, .url] | @tsv'
           done

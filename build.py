@@ -1,4 +1,5 @@
 """Package tracked skill sources and exercise the actual ZIP contents."""
+import json
 import re
 import subprocess
 import sys
@@ -41,3 +42,37 @@ for folder in skills:
             raise ValueError("Missing tests")
         subprocess.run([sys.executable,"-B","-m","unittest","discover","-s","tests"],cwd=root,check=True)
     print(name, version, target)
+
+# Reuse the exact tested standalone files. Healthy Artifacts owns the version.
+
+skill = "healthy-artifacts"
+version = (Path("skills") / skill / "VERSION").read_text().strip()
+assets = Path("plugin")
+manifest_path = ".claude-plugin/plugin.json"
+manifest = json.loads((assets / manifest_path).read_text())
+manifest["version"] = version
+if (manifest["name"], manifest["displayName"], manifest["icon"]) != (
+    "food-for-thought", "Food for Thought", "./logo.png"
+):
+    raise ValueError("Unexpected plugin metadata")
+plugin_zip = out / "food-for-thought.zip"
+with zipfile.ZipFile(out / (skill + ".zip")) as standalone:
+    with zipfile.ZipFile(plugin_zip, "w", zipfile.ZIP_DEFLATED) as bundle:
+        bundle.writestr(manifest_path, json.dumps(manifest, indent=2) + "\n")
+        for name in ("README.md", "logo.png"):
+            bundle.write(assets / name, name)
+        for name in standalone.namelist():
+            bundle.writestr("skills/" + name, standalone.read(name))
+
+    with tempfile.TemporaryDirectory() as tmp, zipfile.ZipFile(plugin_zip) as bundle:
+        if bundle.testzip() or json.loads(bundle.read(manifest_path)) != manifest:
+            raise ValueError("Invalid plugin archive")
+        if not bundle.read(manifest["icon"][2:]).startswith(b"\x89PNG\r\n\x1a\n"):
+            raise ValueError("Invalid plugin icon")
+        for name in standalone.namelist():
+            if bundle.read("skills/" + name) != standalone.read(name):
+                raise ValueError("Skill mismatch: " + name)
+        bundle.extractall(tmp)
+        subprocess.run([sys.executable, "-B", "-m", "unittest", "discover", "-s", "tests"],
+                       cwd=Path(tmp) / "skills" / skill, check=True)
+print(manifest["displayName"], version, plugin_zip)

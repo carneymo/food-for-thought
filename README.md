@@ -11,14 +11,21 @@ We've made information extraordinarily easy to produce. How hard is it to digest
 
 ## Try Healthy Artifacts
 
-1. Download `healthy-artifacts.zip` from [Releases](https://github.com/carneymo/food-for-thought/releases). The source archives contain the entire project.
-2. Upload that ZIP intact as a custom skill in Claude with code execution enabled.
-3. Attach a document and ask “What could I understand in 30 minutes? Show me the cognitive composition.”
+Choose **one** ZIP from [Releases](https://github.com/carneymo/food-for-thought/releases/latest). Skip GitHub’s source archives.
+
+| Download | Contents |
+|---|---|
+| [food-for-thought.zip](https://github.com/carneymo/food-for-thought/releases/latest/download/food-for-thought.zip) | Recommended plugin with the Food for Thought name, icon and Healthy Artifacts skill |
+| [healthy-artifacts.zip](https://github.com/carneymo/food-for-thought/releases/latest/download/healthy-artifacts.zip) | Standalone Healthy Artifacts skill |
+
+Upload the intact ZIP through Claude’s plugin upload with code execution enabled. Attach a document and ask “What could I understand in 30 minutes? Show me the cognitive composition.”
 
 The estimates are experimental comparisons. They cannot measure health, performance or anyone's daily capacity.
 
 ## Develop and release
 
-Run `python3 build.py` from the repository root after staging new files. It builds each skill under `dist/` and tests the extracted packages. Each skill needs a SKILL.md, VERSION and tests directory.
+Run `python3 build.py` after staging new files. It builds both ZIPs under `dist/`, runs tests on each extracted package and checks that the embedded skill matches the standalone skill.
 
-Open a pull request for review. To release a new version, bump the skill's VERSION and update its README and [changelog](CHANGELOG.md). After tests pass on the default branch, GitHub Actions publishes new versions with tags such as `healthy-artifacts-v1.1.0`. Existing releases are skipped.
+Edit the plugin metadata, icon and overview under [plugin/](plugin/). The build sets the packaged manifest version from [Healthy Artifacts VERSION](skills/healthy-artifacts/VERSION). Bump that version for changes to either package and update the [changelog](CHANGELOG.md).
+
+After tests pass on the default branch, GitHub Actions publishes both assets under one tag such as `healthy-artifacts-v1.1.0`. Reruns add missing assets and preserve existing downloads.
