@@ -4,7 +4,7 @@ We've made information extraordinarily easy to produce. How hard is it to digest
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/assets/thought-cubes-mobile.svg">
-  <img src="docs/assets/thought-cubes.svg" width="100%" alt="Each cube represents 10 cognitive calories. In ten minutes, a team update might take 5 cubes (50), a strategy brief 15 (150), and a research critique 30 (300).">
+  <img src="docs/assets/thought-cubes.svg" width="100%" alt="Can you look at this real quick? Each cube represents 10 cognitive calories. Purple shows orientation, teal reading, and orange analysis. A team update takes 50, a strategy brief 150, and a research paper 300 in these examples.">
 </picture>
 
 [**Cognitive Nutrition**](docs/philosophy.md) explores how people absorb information, exercise judgment and sustain demanding work. Its first practical application is [Healthy Artifacts](skills/healthy-artifacts/README.md), a Claude skill that helps readers decide where to spend their attention.
