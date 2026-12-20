@@ -1,0 +1,40 @@
+# Assess the return and the work
+
+## A purpose a reader can recognize
+
+Finish the thought “After using this, someone can …”. Then explain where that understanding matters. “Overview of finance” names a topic. “Trace why a paid invoice can still show an outstanding balance” gives a reader a reason to look. Separate what the author promises from what the artifact actually enables.
+
+Count independent outcomes. Three diagrams tracing one payment can serve one purpose. Forecasting staffing and approving project intake are separate jobs even on one screen. A common umbrella like “manage projects” can conceal several different tasks. Name competing outcomes and their effect on navigation. Consider separate paths or a deliberate application. Never fail something solely for a count.
+
+Identify the most valuable specific insight. Look for unexpected patterns and unfamiliar representations that make the subject easier. A thoughtful diagram can replace pages of prose. Avoid invented nutrient percentages. Describe what the reader gains and the limits on using it.
+
+## Inspect the experience
+
+- Count displayed words across the scope, including meaningful labels, once per distinct piece of content. Exclude code, styles, repeated menus and unused data. Count substantive repeated prose if the reader encounters it again. Use a local word count on extracted reader text where possible. A whitespace count is sufficient for ordinary English prose. Treat tables inspected by pattern separately from prose read line by line.
+- Count views as distinct screens, tabs or modes with materially different content. Ordinary headings, filters and possible permutations are not separate views. Count distinct controls requiring user choices, including meaningful navigation, without multiplying identical actions by row count.
+- For HTML or React source trace reachable content and state changes statically. Dynamic data may be unknown. A screenshot establishes only what is visible. Prefix estimates with ~ and lower bounds with ≥. Never report the word count of a source file as its reading length.
+- Separate subject demands (concepts, prerequisites, dependencies) from presentation demands (orientation, hidden views, unfamiliar symbols, split explanations). Assign low, moderate or high to each based on a specific observation. Explain the biggest driver in the label. Counts inform judgment. Do not apply an automatic penalty per tab.
+- Identify what the reader must connect for themselves. Distinguish reinforcing views from avoidable duplication. Look for a short route through named sections that still preserves a useful insight. Avoid claiming a shortcut gives all the context needed for a consequential decision.
+
+## Adapt to the format
+
+Use the same outcomes and rates across formats. Choose the structural units readers actually encounter. A filename, page count or delivery platform alone tells you little about effort.
+
+| Material | What to count and inspect | What can change effort |
+|---|---|---|
+| Markdown, prose, PRD, design, Word document | Displayed words, sections, tables and figures. Use pages only with stable pagination. | Comparing alternatives, tracing a requirement across sections, resolving exceptions. |
+| PDF or scan | Pages and exhibits. Compare extracted text with the layout where possible. Exclude running headers, repeated footers and duplicate OCR layers. | Columns, diagrams, jump references or poor legibility. Report missing pages or OCR uncertainty. |
+| Slides | Slides, distinct visuals and visible words. Treat notes as separate unless the reader uses them. | Reconstructing missing narration or interpreting a crowded chart. Separate review time from presentation duration. |
+| Spreadsheet | Relevant sheets, tables, charts and steps in a named task. Use a word count only when it helps. | Following a formula, comparing scenarios or locating the authoritative value. Do not count every cell as a word or run macros. |
+| Diagram or image | Visible labels, regions, paths or relationships. | Following a process or comparing states. Word count alone may be immaterial. |
+| Long report or book | Chapters, main argument, references and optional appendices. | Separate core reading from tracing references, proofs or worked examples. Identify any sampling and avoid extrapolating from a lone excerpt. |
+
+For any format, open material only with available, authorized read-only capabilities. Keep confidential details out of the assessment. In a file containing comments, revisions, speaker notes or hidden worksheets, include only what the reader's task needs. Never double-count a document and its duplicate export.
+
+## Bound confidence
+
+Check internal coherence, assumptions, examples and evidence that bear directly on the purpose. Challenge a convenient proxy if the conclusion depends on it. Comparing headcount with demand can mislead when the question is available project capacity. Explain the implication concisely.
+
+Citations establish traceability only. Say what you checked against accessible evidence, what is illustrative, and what remains unverified if it affects use. Do not imply independent validation of a diagram, data source, application behavior or stakeholder agreement. A full audit is separate work. If a decision requires external verification, flag it outside the estimate. Describe the uncertainty even when the material is easy to read.
+
+Prefer one consequential limitation to a list of hypothetical ones. Missing metadata is harmless when purpose and use are apparent. No visible problems is an acceptable result.
