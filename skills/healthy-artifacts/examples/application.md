@@ -1,43 +1,39 @@
-## Cognitive Nutrition · Library repairs
+**Library repairs**
 
-**Purpose** — Report damage to the librarian responsible for a collection.
+# 100 cognitive calories
 
-**Why you might care** — A volunteer can route a repair request without searching the staff directory.
+🟪🟪🟦🟦🟥 🟥🟥🟥🟥🟥
 
-First use by a library volunteer. Estimate covers one note from lookup through confirmation, based on the visible interface.
+*1 square = 10 cognitive calories*
 
-| Characteristic | Assessment |
-|---|---:|
-| Words | ~230 on this path |
-| Views / controls | 3 / 6 |
-| Purposes | 1 shared workflow |
-| Subject / presentation complexity | Low / low |
-| Cognitive density | Accessible to substantial |
-| Cognitive calories per minute | ~13 |
-| Orientation | 1–2 min |
-| Progress in 30 minutes | 100% |
-| Estimated total time | 6–10 min |
-| 30-minute servings | 0.2–0.33 |
-| **Total cognitive calories** | **75–125** |
-| Share of 2,000-unit reference | ~4–6% |
+**⚙️ Application** · Repair request tool · 6–10 min · ~5% of the 2,000-calorie reference
 
-### Cognitive composition
+**Purpose** — Report one damaged book to the responsible librarian.
 
-| Activity | Time | Cognitive calories |
+**Why you might care** — A volunteer can route a request without searching a directory.
+
+**Return** — The tool identifies the recipient. Most of the effort goes into choosing what the librarian needs to know.
+
+**Purpose fit · Partial** — The workflow is clear, but volunteers still need to know whether to update the spreadsheet too.
+
+### Cognitive Nutrition Facts
+
+0.2–0.33 servings of 30 min · First insight in 3–5 min · Low friction
+
+| Where effort goes | Calories | Share |
 |---|---:|---:|
-| Orientation | 1–2 min | 10–20 |
-| Find the book and check the recipient | 2–3 min | 20–30 |
-| Compose and review the note | 3–5 min | 45–75 |
-| **Total** | **6–10 min** | **75–125** |
+| 🟪 Orientation | 15 | 15% |
+| 🟦 Information consumption | 25 | 25% |
+| 🟩 Comprehension | 0 | 0% |
+| 🟧 Integration | 0 | 0% |
+| 🟥 Judgment | 60 | 60% |
 
-**First use** — Find the book, confirm the recipient, then compose the note. Most effort goes into writing useful feedback. Delivery was not tested.
-
-**Adoption** — It's unclear whether the spreadsheet remains in use. Agree on a single record with the volunteers and demonstrate one fictional handoff before the first shift.
-
-*Experimental effort estimates. The reference is for comparison only.*
+*Substantial · ~13 cal/min · Estimated range 75–125 cognitive calories*
 
 ---
 
-Illustrative calculator input for maintainers. Exclude this from the label.
+For maintainers only. Exclude the inputs and exact totals from the default label.
 
-`{"orientation":[1,2,10],"work":[[2,3,10],[3,5,15]]}`
+`{"orientation":[1,2,10],"work":[[2,3,10,0,0],[3,5,15,1,0]],"insight_after":1,"operations":[1,4]}`
+
+| **Total** | 6–10 min | ~13 | 75–125 |

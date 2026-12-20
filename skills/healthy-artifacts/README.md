@@ -1,5 +1,5 @@
 # Cognitive Nutrition
-## Healthy Artifacts · 1.1.0
+## Healthy Artifacts · 1.2.0
 
 > Create a healthy, highly capable organization that can sustain exceptional performance over time, recognize when extraordinary effort is warranted, and deliberately recover afterward.
 
@@ -7,9 +7,13 @@ An eight-hour shift tells us little about the physical demands of a job. The sam
 
 Cognitive Nutrition is a way to discuss those demands. Healthy Artifacts is its first capability. It gives the recipient a practical answer to one question. **What could I understand in the next half hour, and what would it take out of me?**
 
-## What changed in 1.1
+## What changed in 1.2
 
-The default label now includes **Cognitive composition**. Each row shows where a reader spends time and effort. The calculator returns the underlying phases so the breakdown and headline use the same inputs. The rates and comparison reference are unchanged. When a document has an optional appendix, show what the core reading costs separately and make the total scope explicit.
+Read the big number first. It estimates the whole task. The label names the artifact’s purpose, what you gain and whether the evidence supports that outcome. A short decision memo may be exceptionally clear or missing the evidence needed to choose. The label tells you which, when possible.
+
+## Reading the label
+
+The headline is a rounded midpoint. Each colored square represents 10 cognitive calories. The table doubles as the key. Ask for “monochrome”, “ASCII” or “no visuals” if your client renders emoji poorly. Long strips stop after three rows and show the remaining cost numerically. A five-row table divides that estimate among orientation, information consumption, comprehension, integration and judgment. Each minute counts once. The range stays visible. Ask for a detailed breakdown to see the underlying phases, overlapping reasoning demands, optional sections and any additional cost of critical review.
 
 The same label applies to human-written and AI-generated documents, including PRDs, designs, PDFs, Markdown, reports and presentations. It estimates the effort of the reader's task. Use the available content to choose a path through a spreadsheet or interactive application.
 

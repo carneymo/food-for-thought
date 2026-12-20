@@ -1,40 +1,39 @@
-## Cognitive Nutrition · Why a file was held
+**Why a file was held**
 
-**Purpose** — Explain when a blank field stops an entire file from loading.
+# 26 cognitive calories
 
-**Why you might care** — An onboarding specialist can tell whether to resend the file or correct one record.
+🟩🟩
 
-First read by someone familiar with data imports.
+*1 square = 10 cognitive calories · +6 calories*
 
-| Characteristic | Assessment |
-|---|---:|
-| Words | 440 |
-| Views / controls | 1 / 0 |
-| Purposes | 1 |
-| Subject / presentation complexity | Moderate / low |
-| Cognitive density | Accessible · clear nonfiction |
-| Cognitive calories per minute | ~9–10 |
-| Orientation | 0–0.5 min |
-| Progress in 30 minutes | 100% |
-| Estimated total time | 2–3.5 min |
-| 30-minute servings | 0.07–0.12 |
-| **Total cognitive calories** | **20–32.5** |
-| Share of 2,000-unit reference | 1–1.6% |
+**🟢 Understanding** · Import guide · 2–3½ min · ~1% of the 2,000-calorie reference
 
-### Cognitive composition
+**Purpose** — Explain why one blank field can stop an entire file.
 
-| Activity | Time | Cognitive calories |
+**Why you might care** — You need to know whether to correct a record or resend the file.
+
+**Return** — The two examples put the same blank cell in different columns so the effect is immediately visible.
+
+**Purpose fit · Sufficient** — The guide shows both outcomes and the rule that distinguishes them.
+
+### Cognitive Nutrition Facts
+
+0.07–0.12 servings of 30 min · First insight in 0.5–1 min · Low friction
+
+| Where effort goes | Calories | Share |
 |---|---:|---:|
-| Orientation | 0–0.5 min | 0–2.5 |
-| Compare the two files | 2–3 min | 20–30 |
-| **Total** | **2–3.5 min** | **20–32.5** |
+| 🟪 Orientation | 1 | 5% |
+| 🟦 Information consumption | 5 | 19% |
+| 🟩 Comprehension | 20 | 76% |
+| 🟧 Integration | 0 | 0% |
+| 🟥 Judgment | 0 | 0% |
 
-**Shortest path** — The side-by-side examples show why the same blank cell has different consequences depending on the column.
-
-*Experimental effort estimates. The reference is for comparison only.*
+*Accessible · ~10 cal/min · Estimated range 20–33 cognitive calories*
 
 ---
 
-Illustrative calculator input for maintainers. Exclude this from the label.
+For maintainers only. Exclude the inputs and exact totals from the default label.
 
-`{"orientation":[0,0.5,5],"work":[[2,3,10]]}`
+`{"orientation":[0,0.5,5],"work":[[0.5,0.5,10,0,0],[1.5,2.5,10,0,0]],"insight_after":1,"operations":[1,2]}`
+
+| **Total** | 2–3.5 min | ~10 | 20–32.5 |

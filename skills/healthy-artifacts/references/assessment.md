@@ -16,6 +16,17 @@ Identify the most valuable specific insight. Look for unexpected patterns and un
 - Separate subject demands (concepts, prerequisites, dependencies) from presentation demands (orientation, hidden views, unfamiliar symbols, split explanations). Assign low, moderate or high to each based on a specific observation. Explain the biggest driver in the label. Counts inform judgment. Do not apply an automatic penalty per tab.
 - Identify what the reader must connect for themselves. Distinguish reinforcing views from avoidable duplication. Look for a short route through named sections that still preserves a useful insight. Avoid claiming a shortcut gives all the context needed for a consequential decision.
 
+## Check the reasoning the reader supplies
+
+For a representative difficult passage, walk one concrete case from premise to outcome. Check the exception as well. What must the reader remember, bring together, or decide to explain it? Anchor the label to this case without copying sensitive data.
+
+- **Volume** describes the path length. Count meaningful material once.
+- **Complexity** describes the concepts, prerequisites and dependencies. A technical subject may have a clear, easy path.
+- **Integration** measures the work of connecting pieces. Trace which states, time periods, authorities or versions must coexist. A worked example can remove most of that effort. A set of labeled sections can still force the reader to assemble the story.
+- **Judgment** measures the work of choosing an interpretation or testing a claim. Distinguish proposed, assumed, accepted, superseded and conditional statements. A reader can describe a pending decision without settling it. Keep deeper review separate unless the reader needs it.
+
+Name the return for this audience, including understanding or curiosity. Describe its limits. Separate inherent difficulty, productive reasoning and avoidable friction in plain language. A one-line assessment is enough. Avoid percentages of "useful effort" and generic value grades. When a small part delivers the insight, give the shortest route with its limits. When estimating application adoption, separate the effort of learning one workflow from organizational rollout.
+
 ## Adapt to the format
 
 Use the same outcomes and rates across formats. Choose the structural units readers actually encounter. A filename, page count or delivery platform alone tells you little about effort.
@@ -38,3 +49,22 @@ Check internal coherence, assumptions, examples and evidence that bear directly 
 Citations establish traceability only. Say what you checked against accessible evidence, what is illustrative, and what remains unverified if it affects use. Do not imply independent validation of a diagram, data source, application behavior or stakeholder agreement. A full audit is separate work. If a decision requires external verification, flag it outside the estimate. Describe the uncertainty even when the material is easy to read.
 
 Prefer one consequential limitation to a list of hypothetical ones. Missing metadata is harmless when purpose and use are apparent. No visible problems is an acceptable result.
+
+## Choose a primary type and check purpose sufficiency
+
+Use the outcome expected of the reader. Name the physical format separately. Choose a single primary type. Flag a secondary job only when it changes cost or expectations. Color identifies purpose and carries no quality judgment.
+
+| Type | What success means |
+|---|---|
+| 🔵 Awareness | Know what happened or changed |
+| 🟢 Understanding | Explain how or why something works |
+| 🟡 Discovery | Identify a pattern or question worth investigating |
+| 🟣 Alignment | Share an interpretation of scope, commitments or responsibilities |
+| 🟠 Decision | Choose among alternatives with a defensible basis |
+| 🔴 Action | Perform a specific next step |
+| ⚙️ Application | Carry out a repeatable workflow in a tool |
+| ⚪ Other / Emerging | Describe a different useful outcome in the reader's terms |
+
+Check the evidence against that narrow purpose, independently of calories. **Sufficient** means the supplied material reasonably supports the outcome. **Partial** means a particular gap limits it. **Insufficient** means a missing essential prevents the outcome. **Indeterminate** means the available evidence cannot establish sufficiency. State one reason for the status. Avoid global approval or predicting actual stakeholder agreement.
+
+A cheap decision can reflect clear evidence or an omitted tradeoff. Can the reader identify the choice, meaningful alternatives, governing criterion and evidence that differentiates them? A decision request with inadequate evidence stays a Decision. Price the work actually supported and flag the missing basis. Do not imply the decision itself is cheap. A well-scoped explanation can be sufficient even if implementation details remain open. A shared tool can technically work while the intended group has no agreed way to use it.

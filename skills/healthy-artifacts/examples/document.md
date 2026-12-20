@@ -1,45 +1,40 @@
-## Cognitive Nutrition · Changing the enrollment deadline
+**Changing the enrollment deadline**
 
-**Purpose** — Explain which enrollment requests will qualify after the deadline changes.
+# 210 cognitive calories
 
-**Why you might care** — Support leads can identify which late requests need manual review.
+🟪🟦🟩🟩🟩 🟩🟩🟧🟧🟥 🟥🟥🟥🟥🟥\
+🟥🟥🟥🟥🟥 🟥
 
-First read of a fictional policy memo and its optional appendix by a lead familiar with the current deadline.
+*1 square = 10 cognitive calories*
 
-| Characteristic | Assessment |
-|---|---:|
-| Words | 1,800 including appendix |
-| Pages / decision tables | 5 / 2 |
-| Purposes | 1 |
-| Subject / presentation complexity | Moderate / low |
-| Cognitive density | Mixed · clear prose and technical rules |
-| Cognitive calories per minute | ~14–15 |
-| Orientation | 0.5–1 min |
-| Progress in 30 minutes | 100% |
-| Estimated total time | 11.5–17 min |
-| 30-minute servings | 0.4–0.6 |
-| **Total cognitive calories** | **165–245** |
-| Share of 2,000-unit reference | 8–12% |
+**🔴 Action** · Enrollment policy memo · 11½–17 min · ~11% of the 2,000-calorie reference
 
-### Cognitive composition
+**Purpose** — Route late requests for review under a new deadline.
 
-| Activity | Time | Cognitive calories |
+**Why you might care** — You need to apply the cutoff to requests processed after they arrived.
+
+**Return** — The decision table explains routine cases. The appendix helps resolve disputed timestamps.
+
+**Purpose fit · Sufficient** — The receipt rule and worked examples cover both paths.
+
+### Cognitive Nutrition Facts
+
+0.38–0.57 servings of 30 min · First insight in 1.5–3 min · Low friction
+
+| Where effort goes | Calories | Share |
 |---|---:|---:|
-| Orientation | 0.5–1 min | 5–10 |
-| Read the proposed deadline | 5–7 min | 50–70 |
-| Trace exceptions in the decision table | 3–5 min | 60–100 |
-| **Core subtotal** | **8.5–13 min** | **115–180** |
-| Optional appendix · Compare disputed cases | 3–4 min | 50–65 |
-| **Total** | **11.5–17 min** | **165–245** |
+| 🟪 Orientation | 8 | 4% |
+| 🟦 Information consumption | 15 | 7% |
+| 🟩 Comprehension | 46 | 22% |
+| 🟧 Integration | 21 | 10% |
+| 🟥 Judgment | 120 | 57% |
 
-**Shortest path** — Read “Proposed deadline” and the exceptions table. Open the appendix if a disputed case involves conflicting timestamps.
-
-**Main demand** — The reader has to distinguish when a request was received from when the system processed it. The appendix helps resolve that distinction.
-
-*Experimental effort estimates. The reference is for comparison only.*
+*Substantial · ~14 cal/min · Estimated range 165–245 cognitive calories*
 
 ---
 
-Illustrative calculator input for maintainers. The appendix includes a short timeline and a comparison. Exclude this note from the label.
+For maintainers only. Exclude the inputs and exact totals from the default label.
 
-`{"orientation":[0.5,1,10],"work":[[5,7,10],[3,5,20],[1,1,20],[2,3,15]]}`
+`{"orientation":[0.5,1,10],"work":[[1,2,10,0,0],[4,5,10,0,0],[3,5,15,2,1],[1,1,20,1,1],[2,3,15,1,0]],"insight_after":1,"operations":[1,2,4,3,4]}`
+
+| **Total** | 11.5–17 min | ~14 | 165–245 |

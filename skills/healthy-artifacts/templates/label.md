@@ -1,47 +1,47 @@
-# Default reply
+# Default · one compact label per artifact
 
-Use a compact Markdown label. Replace the brackets with specific observations. Keep the core rows together and the order stable. Combine short entries. Leave out optional lines that add no value. For a very short artifact keep both tables concise. Never invent work to fill out the breakdown. For a blind spot narrow the scope visibly or say unknown.
+Begin directly with the title and the calorie count in the largest heading. The first screen must work on its own. Use the format below, with one sentence per field. Keep prose under 85 words. Include exactly one compact table. Do not announce your process. No unsolicited critique, workflow questions or offer of more help.
 
-## Cognitive Nutrition · [Title]
+**[Artifact title]**
 
-**Purpose** — [One concrete outcome, or the distinct jobs if several.]
+# [headline] cognitive calories
 
-**Why you might care** — [Specific insight, decision or ability gained and when it matters.]
+[Calculator strip, then a small scale key]
 
-[Assumed reader and scope, e.g. “First read by an engineer new to billing.”]
+**[symbol] [purpose type]** · [format] · [time range] · [approximate share] of the 2,000-calorie reference
 
-| Characteristic | Assessment |
-|---|---:|
-| Words | [count or estimate] |
-| [Sections / tables, pages / exhibits, slides / charts, or views / controls] | [counts appropriate to format] |
-| Purposes | [number or unclear] |
-| Subject / presentation complexity | [low, moderate or high for each] |
-| Cognitive density | [level and reading equivalent] |
-| Cognitive calories per minute | [average] |
-| Orientation | [minutes included in total] |
-| Progress in 30 minutes | [percentage of substantive path] |
-| Estimated total time | [minutes] |
-| 30-minute servings | [fractional] |
-| **Total cognitive calories** | **[estimate]** |
-| Share of 2,000-unit reference | [percentage] |
+**Purpose** — [Specific outcome of this artifact.]
 
-### Cognitive composition
+**Why you might care** — [How this helps this reader.]
 
-| Activity | Time | Cognitive calories |
+**Return** — [What the reader can now see or do and why it costs this much.]
+
+**Purpose fit · [status]** — [Concrete evidence or most important gap for that outcome.]
+
+### Cognitive Nutrition Facts
+
+[30-minute serving equivalents] · [First insight in time] · [low/moderate/high presentation friction]
+
+| Where effort goes | Calories | Share |
 |---|---:|---:|
-| Orientation | [min] | [units] |
-| [Named section or task] | [min] | [units] |
-| [Other distinct work, if any] | [min] | [units] |
-| **Total** | **[min]** | **[units]** |
+| 🟪 Orientation | [cal] | [%] |
+| 🟦 Information consumption | [cal] | [%] |
+| 🟩 Comprehension | [cal] | [%] |
+| 🟧 Integration | [cal] | [%] |
+| 🟥 Judgment | [cal] | [%] |
 
-Use the calculator's composition rows, with human-readable names. Include orientation only once and omit it when zero throughout. Show a core subtotal before optional material if applicable. Separate optional work clearly. Match both totals to the overview. For partial access use a scoped subtotal or unknowns rather than guessing.
+*[Density] · ~[mean] cal/min · Estimated range [low–high] cognitive calories*
 
-**First 30 minutes** — [Expected milestone or shortest useful named path. Say what is left.]
+Use the calculator's label. The headline is for the whole stated task. When partial, name the measured scope beside it. If cost cannot be supported, say “Effort unknown” and omit unsupported fields and table. Leave the reader free to decide. For a time limit give the likely stopping point within the Return line. For an application, include one material adoption gap under sufficiency if relevant. Use the same layout per item when asked for default previews. For a headline-only request stop before the table.
 
-**Main demand** — [One specific reason. Separate necessary reasoning from avoidable effort.]
+## Display rules
 
-[If material, add one sentence on evidence limits or application adoption. Include a consequential uncertainty even if everything else is simple.]
+Use color by default, including in a terminal unless the user or client indicates a limitation. Copy each row from `label.strip.rows` on its own line with Markdown hard breaks, outside code blocks. Add a small “1 square = 10 cognitive calories” key. Use the corresponding mark from `label.strip.marks` beside each activity in the table. The colored purpose icon is separate from the squares.
 
-*Experimental effort estimates. The reference is for comparison only.*
+On a monochrome request, missing emoji or reported display issues, use numeric style 1. Render the spaced shapes in a plain fenced block and use “1 mark = 10 cognitive calories”. Match the table symbols and omit the purpose emoji. For ASCII-only use style 2. Reuse the same estimates when switching. Do not claim to detect the reader’s font. For screen readers or a no-visuals request omit marks and retain labeled numbers.
 
-For a comparison use the same overview rows with one column per item. Show composition side by side with minutes and calories per item, or separately if the tasks differ. Never attach a food equivalent, pass/fail label or implied ranking of readers.
+Use 15 marks per row unless a wide layout is known (30). Maximum three rows. When `extra_calories` is positive add “+N calories” beside the key. Above the cap the visible marks sample the whole mix proportionally. Keep the full headline and table. Below 10 calories omit the strip and key. If the calculator cannot run, allocate one mark per full 10 calories proportionally by largest remainder as described in the model. Never use the strip as evidence of sufficiency.
+
+## Detail only when requested
+
+If asked for a breakdown, rationale or review, add the volume and competing purposes, assumed reader, subject complexity, first 30-minute milestone, core vs optional costs and any important evidence limits. Show the ordered activity table (minutes, rate, calories and both scenario totals). Describe overlapping minutes of moderate or high integration and judgment separately from the exclusive calorie shares. Explain necessary effort and avoidable friction. For a deeper review, price one supported test separately, with no repeated reading. Do not include these details by default.

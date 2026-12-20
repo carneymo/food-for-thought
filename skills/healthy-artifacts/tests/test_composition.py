@@ -20,7 +20,8 @@ class CompositionTests(unittest.TestCase):
                     self.assertAlmostEqual(sum(p[item][k] for p in result["composition"]),
                                            result[name]["total_" + item], msg=path.name)
             totals = text.split("| **Total** |")[1].splitlines()[0].replace(",", "")
-            values = list(map(float, re.findall(r"\d+(?:\.\d+)?", totals)))
+            times, rate, calories = totals.strip().strip("|").split("|")
+            values = list(map(float, re.findall(r"\d+(?:\.\d+)?", times + " " + calories)))
             self.assertEqual(values, [result[name][metric] for metric in
                                       ("total_minutes", "total_calories")
                                       for name in ("shorter", "longer")], path.name)
