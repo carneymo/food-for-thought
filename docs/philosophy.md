@@ -114,6 +114,7 @@ If an incident ends at 2 a.m. and the responder still owns the 9 a.m. design rev
 
 | Working habit | What it protects |
 |---|---|
+| Show how the facts fit together. | Readers can spend their attention on what the connections mean. |
 | Give a pair of engineers one shared assignment. | Shared reasoning, continuity, and fewer competing mental models. |
 | Give incoming operational work a clear owner and a predictable coordination window. | A reliable response without interrupting the entire team. |
 | Invite people to the part of a discussion that needs their judgment. | Attention for the decisions they can influence. |
@@ -124,6 +125,18 @@ If an incident ends at 2 a.m. and the responder still owns the 9 a.m. design rev
 For example, a team might designate every other Friday as a working day with fewer routine demands and greater discretion over how to work. The team maintains availability, necessary meetings, and operational coverage. Someone might finish an interrupted investigation, consolidate learning, or improve a familiar system. Filling the day with mandatory improvement projects would defeat its purpose.
 
 Recovery also needs room within ordinary days and weeks. A [review of research on short breaks](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0272460) found small improvements in fatigue and vigor. The overall performance effect was inconclusive. That finding supports examining recovery opportunities and leaves the right cadence for a particular team open to experimentation.
+
+### Healthy habits for authors
+
+**Make the connections visible.** Twelve facts can fit on a single screen. If the reader must keep eleven in mind to interpret the twelfth, you have given them a logic puzzle.
+
+An author is responsible for making useful, accurate information accessible to its intended audience. Walk one case from premise to consequence. Put the exception beside the rule it changes. Ask a reader to explain what happens when one assumption changes. Where they have to flip back and rebuild the argument, show the connection once for everyone.
+
+**Design for interruption.** A reader closes a book halfway through a chapter. An engineer leaves a design review to respond to an incident. When they return, how much of the argument will they have to rebuild?
+
+Give people a place to stop and a way back in. At a natural break, capture what we know, what remains open and where to pick up the thread. For a book, that might be a diagram that carries the argument into the next chapter. For a project, it might be a note beside the decision in progress.
+
+A useful test is to return a week later. Can you tell which assumption you were testing and what to do next? Even a highly connected argument can be easy to resume when the author leaves the right clues.
 
 ## Personal fit and responsible use
 
@@ -161,25 +174,28 @@ For an engineer who understands integrations and is new to billing. Follow one c
 | Purposes | 1 |
 | Subject / presentation complexity | High / moderate |
 | Cognitive density | Mixed, with a demanding comparison across systems |
-| Average cognitive calories per minute | About 19 |
+| Average cognitive calories per minute | About 16 |
+| Sustained complex reasoning | 18 min total · 44% of calories |
 | Orientation, included in total | 3–5 min |
 | Progress in 30 minutes | 42–60% of the substantive walkthrough |
 | Estimated total time | 48–65 min |
-| 30-minute servings | 1.6–2.2 |
-| Total cognitive calories | 905–1,225 |
-| Share of the 2,000-unit reference | 45–61% |
+| 30-minute blocks | 1.6–2.2 |
+| Total cognitive calories | 766.5–1,035 |
+| Share of the 2,000-unit reference | 38–52% |
 
 #### Cognitive composition
 
 | Activity | Time | Cognitive calories |
 |---|---:|---:|
-| Orientation | 3–5 min | 30–50 |
-| Follow the posting example | 20–25 min | 300–375 |
-| Trace the identifier across systems | 15–20 min | 375–500 |
-| Work through corrections | 10–15 min | 200–300 |
-| **Total** | **48–65 min** | **905–1,225** |
+| Orientation | 3–5 min | 9–15 |
+| Follow the posting example | 20–25 min | 240–300 |
+| Trace the identifier across systems | 15–20 min | 337.5–450 |
+| Work through corrections | 10–15 min | 180–270 |
+| **Total** | **48–65 min** | **766.5–1,035** |
 
 **First 30 minutes.** Expect to finish the posting example and begin tracing the unmatched invoice. Save correction scenarios for a second sitting.
+
+**Sustained complex reasoning.** Add up the time spent on complex or harder comprehension, integration and judgment across the whole read. Here, tracing the identifier takes 15–20 minutes and accounts for about 44% of the calories. These minutes can occur in separate stretches.
 
 **Where the effort goes.** Following the posting example takes longest. Tracing the identifier takes the most effort because three views give the same identifier different names. Showing those names together would let the reader focus on why the correction fails.
 
@@ -187,18 +203,13 @@ For an engineer who understands integrations and is new to billing. Follow one c
 
 Estimate each activity's duration for a specific reader. Then select the intensity of the thinking required during that time. A long familiar narrative can be easy. A short comparison can be demanding.
 
-| Reading equivalent | Illustrative cognitive calories per minute |
-|---|---:|
-| Familiar article | 5 |
-| Clear nonfiction | 10 |
-| Strategy chapter | 15 |
-| Engineering textbook | 20 |
-| Advanced scientific text | 25 |
-| Research requiring active critique | 30 |
+The [experimental model](../skills/healthy-artifacts/references/model.md) asks four questions. Which facts interact? How much context must stay available? Does a later qualification send the reader back to reinterpret something? What background must the reader supply?
 
-**Multiply each activity's minutes by its rate, then sum the results.** Here the rates in reading order are 10, 15, 25 and 20. The shorter scenario costs (3 × 10) + (20 × 15) + (15 × 25) + (10 × 20) = 905 cognitive calories. The longer scenario costs 1,225. Both average about 19 per minute.
+For each activity, the strongest sustained demand sets one difficulty level. Each step up multiplies the rate by 1.5. Integration starts at 10 calories per minute. A direct handoff costs 10, following a few explicit links costs 15, and reconstructing the same identifier across three unfamiliar views costs 22.5. A separate look back takes time. Count those minutes once.
 
-A serving is a 30-minute comparison window. Divide total minutes by 30 to estimate servings. To estimate progress, subtract orientation from both the available window and the full duration. The shorter scenario leaves 27 minutes for 45 minutes of substantive work, or 60%. The longer one leaves 25 minutes for 60 minutes of work, or about 42%. This estimates how much of the walkthrough the reader can cover. It cannot tell us how much they will retain.
+**Multiply each activity's minutes by its rate, then sum the results.** The shorter walkthrough costs (3 × 3) + (20 × 12) + (15 × 22.5) + (10 × 18) = 766.5 cognitive calories. The longer one costs 1,035. Both average about 16 per minute.
+
+A serving is the task being estimated. Divide total minutes by 30 to express its length in half-hour blocks. To estimate progress, subtract orientation from both the available window and the full duration. The shorter scenario leaves 27 minutes for 45 minutes of substantive work, or 60%. The longer one leaves 25 minutes for 60 minutes of work, or about 42%. This estimates how much of the walkthrough the reader can cover. It cannot tell us how much they will retain.
 
 The 2,000-unit reference gives readers a common denominator. It has no validated relationship to anyone's daily capacity. A share above 100% is possible. It tells us nothing about exhaustion or safe surge limits.
 

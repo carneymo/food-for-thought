@@ -68,3 +68,16 @@ Use the outcome expected of the reader. Name the physical format separately. Cho
 Check the evidence against that narrow purpose, independently of calories. **Sufficient** means the supplied material reasonably supports the outcome. **Partial** means a particular gap limits it. **Insufficient** means a missing essential prevents the outcome. **Indeterminate** means the available evidence cannot establish sufficiency. State one reason for the status. Avoid global approval or predicting actual stakeholder agreement.
 
 A cheap decision can reflect clear evidence or an omitted tradeoff. Can the reader identify the choice, meaningful alternatives, governing criterion and evidence that differentiates them? A decision request with inadequate evidence stays a Decision. Price the work actually supported and flag the missing basis. Do not imply the decision itself is cheap. A well-scoped explanation can be sufficient even if implementation details remain open. A shared tool can technically work while the intended group has no agreed way to use it.
+
+## Purpose fidelity comes first
+
+Read the stated audience, status, purpose and exclusions before inferring a job from a title or missing detail. Give explicit scope priority. If the reader asks a different question, distinguish fit for the stated purpose from fitness for that additional use. Treat the label as an assessment of what someone can do with the material as supplied. Never imply formal approval.
+
+Before choosing Partial or Insufficient, finish “Without this missing element, the reader cannot ___” using the actual promise. Cite one concrete failure in that task. If the answer changes the task, reassess.
+
+- **Essential gap.** A missing cost can block a request to choose the lowest-cost option. State why it matters.
+- **Intentional boundary.** A reference may define categories and direct current contact details to a directory. This is sufficient for classification if the categories work. If the promised task actually requires the unavailable directory, identify the dependency.
+- **Open decision.** A discussion draft can succeed by showing precisely what must be resolved. An open issue, review status, or missing stakeholder agreement alone says nothing about the quality of the draft. Check whether the reader can identify the question, its consequences and what the options imply. A contradiction that prevents the stated outcome can still be a gap.
+- **Costly reconstruction.** When the answer is present but scattered, reflect the cost in integration or friction. Do not quietly redefine completeness as convenience.
+
+Consider recognition of an issue separately from approval, investigation and execution. Preserve necessary limits, distinguish confirmed and proposed authority, and avoid promoting assumptions into facts.

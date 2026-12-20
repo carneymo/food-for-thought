@@ -2,11 +2,15 @@
 
 # 100 cognitive calories
 
-🟪🟪🟦🟦🟥 🟥🟥🟥🟥🟥
+🟪🟦🟦🟥🟥 🟥🟥🟥🟥🟥
 
 *1 square = 10 cognitive calories*
 
 **⚙️ Application** · Repair request tool · 6–10 min · ~5% of the 2,000-calorie reference
+
+**Serving** — A volunteer finds one book and prepares one repair note.
+
+**Sustained complex reasoning** — 0 min total · 0% of calories
 
 **Purpose** — Report one damaged book to the responsible librarian.
 
@@ -14,26 +18,28 @@
 
 **Return** — The tool identifies the recipient. Most of the effort goes into choosing what the librarian needs to know.
 
-**Purpose fit · Partial** — The workflow is clear, but volunteers still need to know whether to update the spreadsheet too.
+**Purpose fit · Sufficient** — The form shows the intended recipient and the information needed to prepare a note.
+
+**Adoption** — Confirm whether this replaces the spreadsheet before onboarding volunteers. Delivery was not tested.
 
 ### Cognitive Nutrition Facts
 
-0.2–0.33 servings of 30 min · First insight in 3–5 min · Low friction
+First insight in 3–5 min — the record identifies the recipient · 0.2–0.3 × 30 min · Low friction
 
-| Where effort goes | Calories | Share |
+| Primary cognitive demand | Calories | Share |
 |---|---:|---:|
-| 🟪 Orientation | 15 | 15% |
-| 🟦 Information consumption | 25 | 25% |
+| 🟪 Orientation | 7 | 7% |
+| 🟦 Information consumption | 19 | 19% |
 | 🟩 Comprehension | 0 | 0% |
 | 🟧 Integration | 0 | 0% |
-| 🟥 Judgment | 60 | 60% |
+| 🟥 Judgment | 74 | 74% |
 
-*Substantial · ~13 cal/min · Estimated range 75–125 cognitive calories*
+*Accessible · ~12 cal/min · Estimated range 74–122 cognitive calories · 0% means no separate step.*
 
 ---
 
 For maintainers only. Exclude the inputs and exact totals from the default label.
 
-`{"orientation":[1,2,10],"work":[[2,3,10,0,0],[3,5,15,1,0]],"insight_after":1,"operations":[1,4]}`
+`{"steps":[[1,2,0,[1,2,1,1]],[2,3,1,[1,2,1,1]],[3,5,4,[2,2,1,1]]],"insight_after":1}`
 
-| **Total** | 6–10 min | ~13 | 75–125 |
+| **Total** | 6–10 min | ~12 | 73.5–121.5 |

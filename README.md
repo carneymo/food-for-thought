@@ -9,6 +9,10 @@ We've made information extraordinarily easy to produce. How hard is it to digest
 
 [**Cognitive Nutrition**](docs/philosophy.md) explores how people absorb information, exercise judgment and sustain demanding work. Its first practical application is [Healthy Artifacts](skills/healthy-artifacts/README.md), a Claude skill that helps readers decide where to spend their attention.
 
+## Reading a book
+
+Ask “What would a typical half hour of reading cost, and where could I stop?” For books the first number covers a representative 30 minutes. The label also shows the whole work, calories per 1,000 words, how much earlier context carries forward and what you would have to revisit after a break. Compare the same reading task and reader across books.
+
 ## Try Healthy Artifacts
 
 Choose **one** ZIP from [Releases](https://github.com/carneymo/food-for-thought/releases/latest). Skip GitHub’s source archives.

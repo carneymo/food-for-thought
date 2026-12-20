@@ -1,13 +1,17 @@
 **Changing the enrollment deadline**
 
-# 210 cognitive calories
+# 220 cognitive calories
 
-🟪🟦🟩🟩🟩 🟩🟩🟧🟧🟥 🟥🟥🟥🟥🟥\
-🟥🟥🟥🟥🟥 🟥
+🟦🟩🟩🟩🟩 🟩🟧🟧🟥🟥 🟥🟥🟥🟥🟥\
+🟥🟥🟥🟥🟥 🟥🟥
 
 *1 square = 10 cognitive calories*
 
-**🔴 Action** · Enrollment policy memo · 11½–17 min · ~11% of the 2,000-calorie reference
+**🔴 Action** · Enrollment policy memo · 11.5–17 min · ~11% of the 2,000-calorie reference
+
+**Serving** — A support lead reads the memo and its appendix once.
+
+**Sustained complex reasoning** — 3 min total · 31% of calories
 
 **Purpose** — Route late requests for review under a new deadline.
 
@@ -19,22 +23,22 @@
 
 ### Cognitive Nutrition Facts
 
-0.38–0.57 servings of 30 min · First insight in 1.5–3 min · Low friction
+First insight in 1.5–3 min — receipt time sets the cutoff · 0.4–0.6 × 30 min · Low friction
 
-| Where effort goes | Calories | Share |
+| Primary cognitive demand | Calories | Share |
 |---|---:|---:|
-| 🟪 Orientation | 8 | 4% |
-| 🟦 Information consumption | 15 | 7% |
-| 🟩 Comprehension | 46 | 22% |
-| 🟧 Integration | 21 | 10% |
-| 🟥 Judgment | 120 | 57% |
+| 🟪 Orientation | 2 | 1% |
+| 🟦 Information consumption | 8 | 3% |
+| 🟩 Comprehension | 54 | 25% |
+| 🟧 Integration | 15 | 7% |
+| 🟥 Judgment | 141 | 64% |
 
-*Substantial · ~14 cal/min · Estimated range 165–245 cognitive calories*
+*Substantial · ~15 cal/min · Estimated range 178–259 cognitive calories*
 
 ---
 
 For maintainers only. Exclude the inputs and exact totals from the default label.
 
-`{"orientation":[0.5,1,10],"work":[[1,2,10,0,0],[4,5,10,0,0],[3,5,15,2,1],[1,1,20,1,1],[2,3,15,1,0]],"insight_after":1,"operations":[1,2,4,3,4]}`
+`{"steps":[[0.5,1,0,[1,1,1,1]],[1,2,1,[1,1,1,1]],[4,5,2,[2,2,1,1]],[3,5,4,[2,2,1,1]],[1,1,3,[2,2,1,1]],[2,3,4,[3,3,2,2]]],"insight_after":1}`
 
-| **Total** | 11.5–17 min | ~14 | 165–245 |
+| **Total** | 11.5–17 min | ~15 | 177.5–259 |

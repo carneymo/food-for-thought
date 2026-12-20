@@ -1,84 +1,80 @@
-# Cognitive calories · model 1.2
+# Cognitive calories · model 1.3
 
-Cognitive calories are relative units. A serving is 30 minutes. The 2,000-unit reference is a comparison convention, with no health or capacity interpretation. Use the same reader, task and scope across all figures. These hypotheses need calibration against real readers.
+These rates are experimental anchors for comparing tasks. A 30-minute block and a 2,000-unit reference provide common scales. Neither establishes a person's capacity.
 
-## Estimate the path
+## Define a serving before assigning rates
 
-1. Choose a first-time reader familiar with the surrounding work unless told otherwise. State the finish line. Default to understanding the whole substantive artifact well enough to explain its main claim, conditions and unresolved boundaries. Cover one representative workflow for a tool. Distinguish recognizing an open choice from deciding it.
-2. Start with the first useful insight. Estimate how soon this reader can explain something concrete, including orientation and a material qualification. Use a fraction of a minute for clear headlines. If this follows the modeled path, end a phase there and set `insight_after` to its 1-based work index. A faster alternate route gets a separate, labeled estimate. Never add it to total time.
-3. Estimate shorter and longer plausible minutes for each distinct operation. Use 0–1 minute for an obvious route, 1–3 for labeled views, 3–8 for an unfamiliar interface. Estimate reading from visible content. Editable starting ranges are 180–240 words/min for clear prose, 110–180 for technical explanation and 60–110 for close analysis. A worked diagram can compress several paragraphs. Inspect what readers actually follow. Check the implied reading pace of the total.
-4. Budget extra minutes only for distinct work such as retracing a disputed exception or comparing two separated accounts. Name the steps. Never add comprehension on top of a close read that already includes it. A decision meeting, external audit and implementing the proposal are separate tasks. For a requested deeper review, describe a useful critical review separately. Estimate incremental review time only for a bounded exercise supported by the material.
-5. Keep to 2–5 substantive phases when practical. Group similar actions. Split a short burst of evaluation from a long explanation. Use a core subtotal when parts are optional. Preserve the full scope on comparisons.
+Name the reader, action, quantity and stopping point. A serving is the task priced. Report the equivalent number of 30-minute blocks separately. Default to one complete substantive read by a domain-familiar first-time reader, including review of the stated limits. A brief lookup, negotiating agreement, verifying external evidence, accepting a proposal and carrying out instructions are separate jobs. For a tool, price one representative first use and specify how many items. Count orientation once. For optional material, preserve a core subtotal for detail.
 
-## Rate each phase by the operation
+Estimate two plausible durations per step. Build from the visible path. Start around 180–240 words/min for easy prose, 110–180 for technical explanations and 60–110 for close analysis. Allow fractions of a minute for headings or an obvious route. Allow extra minutes only for distinct work, such as matching a disputed case across tables. Do not charge for reasoning twice when the close read includes it. Check the implied pace. Longer work can be easy.
 
-Pass each work phase as `[short_minutes, long_minutes, base_rate, integration, judgment]`. Set the base for the material as presented. Then identify what this reader must connect and evaluate. Use the strongest sustained operation in that phase. The effective rate is the maximum of the three rates. This avoids charging twice when reasoning and reading happen together. These anchors are design assumptions, open to calibration.
+Measure **first insight** from entry to the earliest useful fact or distinction the reader could repeat accurately. Inspect the title, lead and first example before budgeting navigation. State the insight. It must advance the stated purpose. Status, date, title or topic alone rarely qualifies. For a proposal, look for the actual change or responsibility split, with any qualification needed to avoid misrepresenting it. If the title carries the answer it can qualify. End a step at that point. Include only orientation needed to get there. Later exploration of controls or a status key belongs later in the path. Do not wait for the first complete section, ability to defend the claim, or a decision. If the shortest useful lookup takes a different route, label it separately and exclude it from the total. Do not invent a time if a useful insight cannot be identified.
 
-| Base | Density | Activity |
-|---:|---|---|
-| 5 | Light · familiar article | Recognize or scan |
-| 10 | Accessible · clear nonfiction | Follow a single explicit explanation |
-| 15 | Substantial · strategy chapter | Follow a linked argument |
-| 20 | Technical · engineering text | Trace a rule or dependency |
-| 25 | Dense · advanced text | Work through unfamiliar abstractions |
-| 30 | Intensive · research critique | Test a model against competing evidence |
+## Price each step
 
-| Level | Integration · what must I connect? | Judgment · what must I evaluate? |
-|---:|---|---|
-| 0 | Relationship supplied, no floor | Read or report a stated answer, no floor |
-| 1 | Follow an explicit link or mapping, 15 | Apply a settled criterion to a case, 20 |
-| 2 | Assemble dispersed facts into one account, 20 | Interpret a conditional boundary or weigh plausible readings, 25 |
-| 3 | Reconstruct interacting states or models across exceptions, 25 | Test competing claims and defend a conclusion under uncertainty, 30 |
+Use numeric steps of `[short minutes, long minutes, activity, [interaction, context, recursion, knowledge]]`. Rate each factor from 1 to 5 for **this reader on this step**. Orientation (0) may appear only first. Set insight_after to the 1-based work step ending at first insight, excluding orientation. Omit if unknown.
 
-For each level above zero identify the actual link or test. Use zero when the representation already does that work. A glossary of 50 terms can be easy. A two-line exception can be demanding. Neither stakes, seniority, length, missing evidence, identifier counts nor the existence of a decision justifies a high rating alone. Repeatedly spotting "pending" is recognition. Explaining when a pending rule would change two workflows requires integration. Approving it is separate.
+Choose the primary activity. Use the **highest sustained factor** as the difficulty level. Each level increases the activity's base rate by 1.5× over the preceding level. The four factors often describe the same struggle. Never multiply or add them together. Keep the exact rate until display.
 
-Use the dominant sustained levels in the detailed view (0 minimal, 1 low, 2 moderate, 3 high). Mention a localized peak when it matters. Never average the ordinal levels or charge a document-wide multiplier. Call out removable navigation effort separately from necessary reasoning. State what a better representation already saves the reader.
+| Activity | 1 Simple | 2 Moderate | 3 Complex | 4 Exceptional | 5 Extreme |
+|---|---:|---:|---:|---:|---:|
+| 0 Orientation · find a starting point | 3 | 4.5 | 6.75 | 10.125 | 15.1875 |
+| 1 Consumption · take in facts | 5 | 7.5 | 11.25 | 16.875 | 25.3125 |
+| 2 Comprehension · explain meaning | 8 | 12 | 18 | 27 | 40.5 |
+| 3 Integration · connect pieces | 10 | 15 | 22.5 | 33.75 | 50.625 |
+| 4 Judgment · weigh or apply criteria | 12 | 18 | 27 | 40.5 | 60.75 |
 
-## Show how long the hard work lasts
+### What drives difficulty?
 
-In detailed mode, report minutes of **moderate or high** integration and judgment separately when material. For each scenario, sum work minutes where that dimension is level 2 or 3. The calculator returns `integration_minutes` and `judgment_minutes`. Report both alongside concrete tasks. They overlap. When reporting their union, use `integration_or_judgment_minutes`, which counts each qualifying phase once. These minutes are already included in the total. They describe exposure across a path, not uninterrupted focus or an added charge. For zero minutes use a short qualitative label. Leave unclassified durations unknown when replaying older inputs.
+Use the anchors below. Level 2 covers a few explicit links, a short carry between nearby passages, one clarifying look back or a familiar concept to recall. Level 4 requires sustained reconciliation across competing models, states, revisions or specialties. Reserve 5 for specific evidence that level 4 cannot capture. If uncertain use the lower supported level.
 
-## Keep the depth of reading visible
+| Factor | 1 · Simple | 3 · Complex | 5 · Extreme |
+|---|---|---|---|
+| Element interactivity | Independent facts or a direct mapping | Several rules jointly determine a result | Changing one assumption propagates through a web of mutually dependent conditions |
+| Context maintenance | Everything needed appears together | Carry status, scope or identities across sections | Maintain multiple evolving models with conflicting states and overlapping identifiers throughout |
+| Recursive comprehension | One forward pass | A later qualification requires reinterpreting an earlier claim | Repeatedly revise earlier interpretations as downstream consequences change upstream assumptions |
+| Prerequisite knowledge | This reader has the necessary background or the text supplies it | Reconstruct omitted specialist conventions from prior knowledge | Combine multiple unfamiliar specialties with little support to decode the argument |
 
-During analysis distinguish three outcomes. **First insight** is the earliest useful takeaway. **Understanding** means being able to explain the conditions and limits, including what remains open. **Critical review** means testing whether the stated intent survives a specific exception and defending a conclusion. Name the test. Estimate the extra time after reading in a second calculation with zero orientation unless a new surface requires it. If asked for a combined estimate, append those work phases once and recalculate. State what would still require external evidence. Do not invent an approval timeline.
+Record a concrete reason for the highest rating in the working breakdown. Consider how a worked example, definitions or an explicit handoff can lower the burden. Matching twelve labels to twelve adjacent values may be level 1 integration. If changing one clue makes the reader rebuild several earlier pairings repeatedly, the affected minutes may be level 4. If the author supplies the solved sequence, rate the work left to the reader. Count the connections the reader must make. Never infer a high level from length, title, consequences or the number of references alone. If missing background makes the task infeasible, state that limit.
 
-When the author's aim is a quick introduction, check whether the opening alone tells a reader what changes, what must stay true and who is affected. If the reader needs the reference sections for those answers, say which fact is missing. Keep the cost of the shorter task separate.
+Separate **time** from **intensity**. Price a distinct return pass only when you can identify what sends the reader back, where they go and what they must reconsider. Include it once in the minutes. A simple lookup can take time at a low rate. Recursive difficulty measures the mental work of reinterpreting the material. Never apply a generic rereading surcharge. Isolate short peaks and keep easy sections at their own rates.
 
-## Calculate and check
+Pick the main activity, then ask how difficult that specific operation is for this reader. Ground each choice in an example. Spend each minute once. Split a mixed phase only when each action warrants distinct time. Do not automatically assign judgment to decisions the text merely describes. Check for actual judgment during a read: if understanding requires choosing between plausible meanings, applying a criterion to an ambiguous case or testing consistency, include that operation even when approval is excluded. If the material supplies the distinctions, explanation alone can legitimately contain zero primary judgment. Never add a review just to change the mix.
 
-Run from the skill folder. Use numeric inputs only. Orientation is a triple. Older three-number work phases remain valid for replay with the supplied rate and no inferred ratings. Use five numbers for new assessments.
+The fourth field also accepts a single level (1–5) for controlled comparisons and older step inputs. This uses the current curve. Reproduce earlier rates with the corresponding calculator version.
+
+For optional overlapping reasoning measures use six fields on every work step. Append integration and judgment demand respectively, each 0 absent, 1 low, 2 moderate or 3 high. These annotations have no effect on the rate. The calculator reports minutes at levels 2–3 on each axis and their union. Never sum overlapping times. The visible calorie allocation always uses one primary demand per step. A zero share means no phase was primarily that activity.
+
+## Sustained complex reasoning
+
+Sum minutes for comprehension, integration and judgment (activities 2–4) at difficulty 3–5. Use each step's midpoint. These are cumulative minutes across the serving. Several separate stretches can contribute. Never infer uninterrupted focus. Rate demanding navigation and scanning under their own activities. If a reader must infer what unfamiliar labels mean or reconcile competing statuses, price that portion as reasoning.
+
+Divide the qualifying midpoint calories by the full unrounded midpoint calories including orientation. This is the share of effort spent reasoning at those levels. It is already in the total. Copy `label.complex_reasoning.display`. When calculating by hand use whole minutes and percentage points rounded half up, <1 for positive values below one, and >99 for a partial share above 99%. Use 0 for known absence and unknown for missing evidence.
+
+## Run and interpret
 
 ```sh
 python3 scripts/calculate.py <<'JSON'
-{"orientation":[0.5,1,10],"work":[[1,2,10,0,0],[3,5,15,2,1],[2,3,15,3,2]],"insight_after":1,"operations":[1,2,3]}
+{"steps":[[0.1,0.2,0,[1,1,1,1]],[0.3,0.5,1,[1,1,1,1]],[2,3,2,[2,1,1,1]],[2,4,3,[3,2,2,1]]],"insight_after":1}
 JSON
 ```
 
-If execution is unavailable use the same arithmetic manually. For each scenario independently:
+For new assessments use steps exclusively. The older work, orientation and operations fields replay historical inputs only. Never mix formats.
 
-- Sum minutes and minutes × effective rate across phases, including orientation once. Mean rate = total calories / total minutes. Distinguish the costliest phase from the hardest minute.
-- First insight includes orientation through the named work phase. Progress in 30 minutes = clamp((30 − orientation) / substantive minutes, 0, 1). This is the share of the path by time, never retention. Use the phase order to name the milestone. First-serving cost includes only time actually used up to 30 minutes.
-- Serving equivalents = total minutes / 30. Reference share = calories / 2,000 × 100%. Values above 100% imply nothing about a person's limits.
-- Map composition rows to activities by index. Keep repeated rates separate. Group rows only by summing corresponding endpoints. Exclude subtotals when adding. Confirm that detailed rows reconcile with exact totals. Show time and calorie ranges without rounding away small values. Keep exact totals for checking. In short summaries use approximate whole calories, round time to a useful interval and prefer “under a minute” over spurious precision. Sort each displayed metric independently. Round percentages and rates sensibly without rounding partial completion to 100%.
-- For a shorter window also report the requested milestone. Optional deeper review must have its own scope and estimate. Never add hypothetical review to default understanding.
+Use the calculator's label fields for headline, reference_share, servings (30-minute equivalents), density, mean_rate, range, breakdown and strip. Round mean_rate half up to an integer. For times below a minute use readable seconds or a fraction. Preserve meaningful bounds. Use unknown for insufficient evidence. Include only the requested coverage.
 
-Sanity check the result against the actual path. Explain an unexpectedly high or low estimate through a concrete operation. Do not target an expected score or spread. For version comparisons, distinguish changed minutes from changed rates and disclose changes in reader, task or coverage.
+If execution is unavailable, calculate each scenario independently:
 
-## Calculate the compact label
+- Sum minutes and minutes × rate, including orientation. The headline is the midpoint of calorie totals rounded half up to tens from 50 upward, otherwise units. Fall back to units then the actual midpoint when rounding outside the interval. Round endpoints half up. Round the reference percentage from the headline divided by 2,000. Use <1% if appropriate.
+- Use the sum of scenario calories divided by the sum of scenario minutes for density. Boundaries at 7.5, 12.5, 17.5, 22.5 and 27.5 separate light, accessible, substantial, technical, dense and intensive. Divide both time endpoints by 30 and round to tenths for block equivalents. Never collapse different rounded endpoints.
+- First insight includes the ordered prefix through the specified step. Progress at 30 minutes is (30 minus orientation) / substantive minutes, clamped to 0–1. This expresses time through the path. Name the actual section reached on request.
+- Use midpoint costs by activity to distribute headline calories and 100 percentage points separately by largest remainder. Use fixed table order for ties. Keep exact totals for detailed composition. Distinguish the largest total from the hardest minute.
+- Each full 10 calories buys one mark, up to 90. Allocate marks proportionally from the same weights. Group in fives, 15 per row by default or 30 for wide displays. Label overflow or remainder. Numeric style 0 uses color, 1 monochrome and 2 ASCII. Display changes must not affect estimates.
 
-Include an `operations` array of numeric codes, one per work phase. Orientation is automatic. Pick the dominant activity by what the reader actually does. Split work when a distinct operation has a defensible duration, keeping both endpoint totals unchanged.
+For comparisons distinguish changes to scope, timing and rates. If testing a model revision, hold the path and minutes fixed for a separate sensitivity check. A retrospective reconstruction of earlier inputs must be labeled. No result establishes observed effort or effectiveness.
 
-1. Information consumption — scan or read the presented facts.
-2. Comprehension — follow an explanation or example to grasp its meaning.
-3. Integration — combine pieces into a single account.
-4. Judgment — apply criteria, weigh interpretations or evaluate a choice.
+## Reading across sessions
 
-Each minute belongs to one operation for display. This classification never changes cost. A phase can demand both integration and judgment. The detailed time measures can overlap while calorie shares cannot. Never fabricate activity for a missing category. Mark it zero. Match the example labels in the package.
+For prose, pass an optional positive integer `words` for the assessed scope, counted once even when revisiting a passage. For books and sustained readings add `long_form` with two numeric ratings as described in [the long-form label](../templates/long-form.md). Both inputs require steps. Use ordinary mode below 30 midpoint minutes. Omit words when unknown.
 
-Use `label.headline` and `label.breakdown` exactly. The headline is the midpoint of the two total estimates rounded half up to tens from 50 onward, otherwise to units. Use finer precision for narrow ranges when necessary. Reference share is the displayed estimate divided by 2,000. Round half up to whole percentages and show <1% when needed. Use no daily quota language. Round scenario times and bounds for readability. Mean rate uses the original totals. Pick the nearest density band to the mean, using the higher band for a tie.
-
-For manual fallback allocate the displayed calories and 100 percentage points separately in proportion to each operation's unrounded midpoint cost. Take floors and distribute remaining units by largest fractional remainder, breaking ties in table order. Mark positive values rounding to zero as <1. Preserve tiny fractional headlines. Keep exact scenario totals for the detailed view. When replaying an old model, supply operations from the observed activities or leave the breakdown unknown.
-
-## Display options
-
-With operations, the calculator returns `label.strip`. Use numeric `style` 0 for color (default), 1 for separated monochrome shapes, 2 for ASCII. Numeric `width` defaults to 15 marks and optionally allows 30. Each mark stands for 10 calories of the displayed total. Allocate min(floor(headline / 10), 3 × width) marks by largest remainder from the original midpoint weights. Group in fives, show any remainder separately, and retain the numeric table even when a small category gets no mark. Options affect display only.
+Use unrounded midpoint calories C and minutes T. Calories per 1,000 words = 1,000 × C / words. The representative serving costs 30 × C / T and contains 30 × complex minutes / T. Its average word coverage is 30 × words / T. Round the serving headline to units. The opening half hour follows actual step order and can differ materially. Do not derive rates from rounded headlines or average chapter rates without weighting by minutes. Qualitative ratings add no calories.

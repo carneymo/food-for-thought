@@ -1,14 +1,17 @@
 **Which train should wait?**
 
-# 350 cognitive calories
+# 300 cognitive calories
 
-🟪🟦🟦🟧🟧 🟧🟧🟧🟧🟧 🟧🟧🟧🟧🟧\
-🟧🟥🟥🟥🟥 🟥🟥🟥🟥🟥 🟥🟥🟥🟥🟥\
-🟥🟥🟥🟥🟥
+🟪🟦🟧🟧🟧 🟧🟧🟧🟧🟧 🟧🟧🟧🟥🟥\
+🟥🟥🟥🟥🟥 🟥🟥🟥🟥🟥 🟥🟥🟥🟥🟥
 
 *1 square = 10 cognitive calories*
 
-**🟠 Decision** · Dispatch brief · 11–17 min · ~18% of the 2,000-calorie reference
+**🟠 Decision** · Dispatch brief · 11–17 min · ~15% of the 2,000-calorie reference
+
+**Serving** — A dispatcher prepares one recommendation using the supplied timetables.
+
+**Sustained complex reasoning** — 12 min total · 95% of calories
 
 **Purpose** — Recommend whether to hold the last connecting train.
 
@@ -20,22 +23,22 @@
 
 ### Cognitive Nutrition Facts
 
-0.37–0.57 servings of 30 min · First insight in 2–3 min · Low friction
+First insight in 2–3 min — a missed connection means an overnight wait · 0.4–0.6 × 30 min · Low friction
 
-| Where effort goes | Calories | Share |
+| Primary cognitive demand | Calories | Share |
 |---|---:|---:|
-| 🟪 Orientation | 10 | 3% |
-| 🟦 Information consumption | 22 | 6% |
+| 🟪 Orientation | 5 | 1% |
+| 🟦 Information consumption | 11 | 4% |
 | 🟩 Comprehension | 0 | 0% |
-| 🟧 Integration | 124 | 36% |
-| 🟥 Judgment | 194 | 55% |
+| 🟧 Integration | 111 | 37% |
+| 🟥 Judgment | 173 | 58% |
 
-*Dense · ~25 cal/min · Estimated range 275–430 cognitive calories*
+*Technical · ~22 cal/min · Estimated range 237–371 cognitive calories · 0% means no separate step.*
 
 ---
 
 For maintainers only. Exclude the inputs and exact totals from the default label.
 
-`{"orientation":[1,1,10],"work":[[1,2,10,1,0],[4,6,15,3,1],[5,8,15,2,3]],"insight_after":1,"operations":[1,3,4]}`
+`{"steps":[[1,1,0,[1,2,1,1]],[1,2,1,[1,2,1,1]],[4,6,3,[3,3,2,2]],[5,8,4,[3,3,2,2]]],"insight_after":1}`
 
-| **Total** | 11–17 min | ~25 | 275–430 |
+| **Total** | 11–17 min | ~22 | 237–370.5 |

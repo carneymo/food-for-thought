@@ -35,8 +35,8 @@ class NutritionTests(unittest.TestCase):
         self.assertLess(row["serving_equivalents"], 1)
 
     def test_examples(self):
-        for title, fast, slow in [("technical", 905, 1225), ("brief", 20, 32.5),
-                                  ("application", 75, 125)]:
+        for title, fast, slow in [("technical", 810, 1102.5), ("brief", 14.5, 24),
+                                  ("application", 73.5, 121.5)]:
             raw = (ROOT / "examples" / (title + ".md")).read_text(encoding="utf8")
             model = json.loads(re.search(r"^`(\{.*\})`$", raw, re.M)[1])
             out = evaluate(model)

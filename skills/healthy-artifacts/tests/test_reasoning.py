@@ -61,7 +61,7 @@ class ReasoningTests(unittest.TestCase):
         for path in (ROOT / "examples").glob("*.md"):
             body = path.read_text(encoding="utf8")
             data = json.loads(re.search(r"^`(\{.*\})`$", body, re.M)[1])
-            self.assertTrue(all(len(p) == 5 for p in data["work"]))
+            self.assertTrue(all(len(p) == 4 for p in data["steps"]))
             out = evaluate(data)
             label = re.search(r"First insight in ([0-9.]+)–([0-9.]+)", body)
             self.assertEqual([float(x) for x in label.groups()],

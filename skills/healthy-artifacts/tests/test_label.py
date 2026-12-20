@@ -55,6 +55,7 @@ class LabelTests(unittest.TestCase):
             for line in strip["rows"]:
                 self.assertIn(line, public)
             for mark, row in zip(strip["marks"], label["breakdown"]):
-                self.assertIn(f"| {mark} {row['operation']} | {row['calories']:,} | {row['percent']}% |", public)
+                pct = "<1" if row["present"] and not row["percent"] else row["percent"]
+                self.assertIn(f"| {mark} {row['operation']} | {row['calories']:,} | {pct}% |", public)
             self.assertEqual(sum(r["percent"] for r in label["breakdown"]), 100)
             self.assertEqual(sum(r["calories"] for r in label["breakdown"]), label["headline"])

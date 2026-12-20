@@ -1,12 +1,16 @@
 **Why a file was held**
 
-# 26 cognitive calories
+# 19 cognitive calories
 
-🟩🟩
+🟩
 
-*1 square = 10 cognitive calories · +6 calories*
+*1 square = 10 cognitive calories · +9 calories*
 
-**🟢 Understanding** · Import guide · 2–3½ min · ~1% of the 2,000-calorie reference
+**🟢 Understanding** · Import guide · 2–3.5 min · ~1% of the 2,000-calorie reference
+
+**Serving** — An onboarding specialist reads both examples once.
+
+**Sustained complex reasoning** — 0 min total · 0% of calories
 
 **Purpose** — Explain why one blank field can stop an entire file.
 
@@ -18,22 +22,22 @@
 
 ### Cognitive Nutrition Facts
 
-0.07–0.12 servings of 30 min · First insight in 0.5–1 min · Low friction
+First insight in 0.5–1 min — the column changes the consequence · 0.1 × 30 min · Low friction
 
-| Where effort goes | Calories | Share |
+| Primary cognitive demand | Calories | Share |
 |---|---:|---:|
-| 🟪 Orientation | 1 | 5% |
-| 🟦 Information consumption | 5 | 19% |
-| 🟩 Comprehension | 20 | 76% |
+| 🟪 Orientation | 1 | 4% |
+| 🟦 Information consumption | 2 | 13% |
+| 🟩 Comprehension | 16 | 83% |
 | 🟧 Integration | 0 | 0% |
 | 🟥 Judgment | 0 | 0% |
 
-*Accessible · ~10 cal/min · Estimated range 20–33 cognitive calories*
+*Light · ~7 cal/min · Estimated range 15–24 cognitive calories · 0% means no separate step.*
 
 ---
 
 For maintainers only. Exclude the inputs and exact totals from the default label.
 
-`{"orientation":[0,0.5,5],"work":[[0.5,0.5,10,0,0],[1.5,2.5,10,0,0]],"insight_after":1,"operations":[1,2]}`
+`{"steps":[[0,0.5,0,[1,1,1,1]],[0.5,0.5,1,[1,1,1,1]],[1.5,2.5,2,[1,1,1,1]]],"insight_after":1}`
 
-| **Total** | 2–3.5 min | ~10 | 20–32.5 |
+| **Total** | 2–3.5 min | ~7 | 14.5–24 |

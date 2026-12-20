@@ -1,14 +1,21 @@
 **From payment to reconciliation**
 
-# 1,070 cognitive calories
+# 960 cognitive calories
 
-🟪🟪🟦🟦🟩 🟩🟩🟩🟩🟩 🟩🟩🟩🟩🟩\
-🟩🟩🟧🟧🟧 🟧🟧🟧🟧🟧 🟧🟧🟧🟧🟧\
-🟧🟧🟧🟧🟧 🟥🟥🟥🟥🟥 🟥🟥🟥🟥🟥
+🟦🟩🟩🟩🟩 🟩🟩🟩🟩🟩 🟩🟩🟩🟩🟩\
+🟩🟩🟩🟩🟩 🟩🟩🟩🟩🟩 🟩🟩🟧🟧🟧\
+🟧🟧🟧🟧🟧 🟧🟧🟧🟧🟧 🟧🟧🟧🟧🟧\
+🟧🟧🟧🟧🟧 🟧🟧🟧🟧🟧 🟧🟧🟧🟧🟧\
+🟧🟧🟧🟧🟧 🟧🟧🟧🟧🟥 🟥🟥🟥🟥🟥\
+🟥🟥🟥🟥🟥 🟥🟥🟥🟥🟥 🟥🟥🟥🟥🟥
 
-*1 square = 10 cognitive calories · +620 calories*
+*1 square = 10 cognitive calories · +60 calories*
 
-**🟢 Understanding** · Technical walkthrough · 48–65 min · ~54% of the 2,000-calorie reference
+**🟢 Understanding** · Technical walkthrough · 48–65 min · ~48% of the 2,000-calorie reference
+
+**Serving** — An integration engineer follows the complete walkthrough including corrections.
+
+**Sustained complex reasoning** — 20 min total · 47% of calories
 
 **Purpose** — Trace why a posted payment fails to match an invoice.
 
@@ -20,22 +27,22 @@
 
 ### Cognitive Nutrition Facts
 
-1.6–2.17 servings of 30 min · First insight in 5–8 min · Moderate friction
+First insight in 0.75–1.5 min — posting and matching can diverge · 1.6–2.2 × 30 min · Moderate friction
 
-| Where effort goes | Calories | Share |
+| Primary cognitive demand | Calories | Share |
 |---|---:|---:|
-| 🟪 Orientation | 40 | 4% |
-| 🟦 Information consumption | 38 | 4% |
-| 🟩 Comprehension | 301 | 28% |
-| 🟧 Integration | 440 | 41% |
-| 🟥 Judgment | 251 | 23% |
+| 🟪 Orientation | 1 | <1% |
+| 🟦 Information consumption | 6 | 1% |
+| 🟩 Comprehension | 275 | 29% |
+| 🟧 Integration | 452 | 47% |
+| 🟥 Judgment | 226 | 23% |
 
-*Technical · ~19 cal/min · Estimated range 905–1,225 cognitive calories*
+*Substantial · ~17 cal/min · Estimated range 810–1103 cognitive calories*
 
 ---
 
 For maintainers only. Exclude the inputs and exact totals from the default label.
 
-`{"orientation":[3,5,10],"work":[[2,3,15,1,0],[18,22,15,1,0],[15,20,15,3,1],[10,15,15,2,1]],"insight_after":1,"operations":[1,2,3,4]}`
+`{"steps":[[0.25,0.5,0,[1,1,1,1]],[0.5,1,1,[1,2,1,1]],[20.25,25.5,2,[2,2,1,1]],[17,23,3,[3,3,2,2]],[10,15,4,[2,2,1,1]]],"insight_after":1}`
 
-| **Total** | 48–65 min | ~19 | 905–1225 |
+| **Total** | 48–65 min | ~17 | 810–1102.5 |

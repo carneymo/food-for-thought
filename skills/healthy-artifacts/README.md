@@ -1,5 +1,6 @@
 # Cognitive Nutrition
-## Healthy Artifacts · 1.2.0
+
+## Healthy Artifacts · 1.3.0
 
 > Create a healthy, highly capable organization that can sustain exceptional performance over time, recognize when extraordinary effort is warranted, and deliberately recover afterward.
 
@@ -7,15 +8,25 @@ An eight-hour shift tells us little about the physical demands of a job. The sam
 
 Cognitive Nutrition is a way to discuss those demands. Healthy Artifacts is its first capability. It gives the recipient a practical answer to one question. **What could I understand in the next half hour, and what would it take out of me?**
 
-## What changed in 1.2
+## What changed in 1.3
 
-Read the big number first. It estimates the whole task. The label names the artifact’s purpose, what you gain and whether the evidence supports that outcome. A short decision memo may be exceptionally clear or missing the evidence needed to choose. The label tells you which, when possible.
+The label starts with the cost and states the exact task it covers. A reference can take a few seconds to use and much longer to read end to end. The first useful insight gets its own time. A 30-minute block is a comparison interval.
+
+The calculator now separates the kind of thinking from its difficulty. Matching a name to one row and reconciling conflicting rules both require integration, at different rates. The strongest sustained demand sets one of five difficulty levels. Consider interacting facts, context held across sections, reinterpretation and prerequisite knowledge. Each increase multiplies the base rate by another 1.5. This curve is experimental. A full read, a critical review and acting on a decision have separate costs.
+
+Purpose fit follows the author's stated outcome and exclusions. A proposal can support a useful discussion while a decision remains open. For shared tools the label includes a separate note on adoption.
 
 ## Reading the label
 
-The headline is a rounded midpoint. Each colored square represents 10 cognitive calories. The table doubles as the key. Ask for “monochrome”, “ASCII” or “no visuals” if your client renders emoji poorly. Long strips stop after three rows and show the remaining cost numerically. A five-row table divides that estimate among orientation, information consumption, comprehension, integration and judgment. Each minute counts once. The range stays visible. Ask for a detailed breakdown to see the underlying phases, overlapping reasoning demands, optional sections and any additional cost of critical review.
+The headline is a rounded midpoint. **Sustained complex reasoning** adds up the minutes spent on complex or harder comprehension, integration and judgment. Its percentage describes their share of all calories. The minutes can occur in separate stretches and already count toward the total.
+
+Each colored square represents 10 cognitive calories. The table doubles as the key. Ask for “monochrome”, “ASCII” or “no visuals” if your client renders emoji poorly. Long strips stop at 900 calories (six standard rows or three wide rows) and show the remaining cost numerically. A five-row table divides that estimate among orientation, information consumption, comprehension, integration and judgment. Each minute counts once. The range stays visible. Ask for the detailed breakdown to see the activities, optional sections, overlapping demands when estimated and separate cost of critical review. Zero indicates that no phase was primarily spent on that activity.
 
 The same label applies to human-written and AI-generated documents, including PRDs, designs, PDFs, Markdown, reports and presentations. It estimates the effort of the reader's task. Use the available content to choose a path through a spreadsheet or interactive application.
+
+## Reading a book
+
+Ask “What would a typical half hour of reading cost, and where could I stop?” For books the first number covers a representative 30 minutes. The label also shows the whole work, calories per 1,000 words, how much earlier context carries forward and what you would have to revisit after a break. Compare the same reading task and reader across books.
 
 ## Use it
 

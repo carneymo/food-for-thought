@@ -1,7 +1,7 @@
 {
   "name": "food-for-thought",
   "displayName": "Food for Thought",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Estimate how much attention a document deserves. Healthy Artifacts breaks down reading time and cognitive effort, compares versions and suggests clearer ways to communicate.",
   "author": {"name": "Ryan Carney-Mogan"},
   "homepage": "https://github.com/carneymo/food-for-thought",
