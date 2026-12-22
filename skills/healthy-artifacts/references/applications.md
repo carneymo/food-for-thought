@@ -2,7 +2,7 @@
 
 A diagram can be interactive and still have one explanatory purpose. Treat an artifact as an application when users conduct work through it, change shared records, depend on others' participation, submit information or complete distinct workflows. Evaluate a multi-purpose dashboard for these signals. A temporary workshop tool can require coordinated adoption.
 
-Choose a named representative workflow. Estimate first successful use, including orientation. For repeated work, separate one-time setup from the likely cost per later use if observable. Keep rollout and training for groups outside the individual's calories. Never multiply all possible filter states or repeated records into first-use time. Avoid implying that a workflow was tested when only source or screenshots were inspected.
+Identify every primary workflow and its finish line. Price each separately from setup through completion. For repeated work, separate one-time setup from the likely cost per later use if observable. Keep rollout and training for groups outside the individual's calories. Never multiply all possible filter states or repeated records into first-use time. Avoid implying that a workflow was tested when only source or screenshots were inspected.
 
 Match the workflow to the question. Finding a ranking, understanding the portfolio and defending a capacity decision have different stopping points. If the user describes the cost of understanding a board, include interpreting unfamiliar project names, reconciling status meanings and tracing the origin of disputed entries where evidence permits. Check whether missing inputs are treated as zero or silently excluded. Distinguish time to see a number from time to understand what it supports.
 

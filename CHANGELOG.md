@@ -2,6 +2,8 @@
 
 ## Healthy Artifacts v1.5.0
 
+- Inventory static materials, separate engagement phases from activities and report coverage per workflow. Estimate recurring units from evidence, with optional local JSON diagnostics and repeatability checks.
+
 - Show intensity and total effort, plain-language composition and targeted healthy habits.
 - Compare measured sections and independent workflows. Show collective demand when supported. Readers decide value.
 

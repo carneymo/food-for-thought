@@ -65,20 +65,22 @@ class Report:
         self.box(40, y, 532, 115, INK, 8)
         self.text(55, y+28, b["title"], 13, PAPER, True, width=234)
         self.text(55, y+47, b["author"], 10, PAPER, width=234)
-        for x, value, unit in [(304, s["headline"], "CAL / 30 MIN"), (431, l["headline"], "CAL / WHOLE BOOK")]:
+        for x, value, unit in [(304, s["headline"], "CAL / 30 MIN"), (431, l["headline"], "CAL / PORTION" if b["coverage"]=="Partial" else "CAL / WHOLE BOOK")]:
             self.text(x, y+28, count(value), 19, PAPER, True, width=123)
             self.text(x, y+47, unit, 9, "#83E0CA", True)
-        self.text(55, y+60, f'{l["rate_text"]} cal/min · {l["intensity"]} intensity', 9, PAPER, True)
+        self.text(55, y+60, f'{l["rate_text"]} cal/min · {l["intensity"]} intensity · {b["coverage"]}', 9, PAPER, True)
         strip = s["strip"]
         marks = "".join(strip["rows"]).replace(" ", "")
         pitch = min(9.3, 501 / max(1, len(marks)))
         for i, mark in enumerate(marks):
-            self.box(55+i*pitch, y+66, pitch*.81, 12, COLORS[strip["marks"].index(mark)], 1)
+            self.box(55+i*pitch, y+66, pitch*.81, 12, COLORS[5-len(strip["marks"])+strip["marks"].index(mark)], 1)
         extra = strip["extra_calories"]
         key = "30-minute serving    /    10 calories per square"
         self.text(55, y+98, key + (f"    /    +{extra:,} calories" if extra else ""), 9, PAPER)
 
     def overview(self, items):
+        if len({len(b["label"]["breakdown"]) for b in items}) != 1:
+            raise ValueError("Reassess legacy books with phases before comparing.")
         self.start("READING COMPARISON")
         self.text(40, 92, "Two books, one half hour" if len(items) == 2 else "A half hour of reading", 25, bold=True)
         self.text(40, 117, "Cognitive calories estimate the effort of understanding what you read.", 11)
@@ -87,14 +89,14 @@ class Report:
         y = 142+len(items)*129+31
         self.text(40, y, "Where the effort goes", 16, bold=True)
         self.box(40, y+17, 532, 25, PALE)
-        self.text(49, y+34, "Whole book", 10, GREEN, True)
+        self.text(49, y+34, "Assessed scope", 10, GREEN, True)
         for i, b in enumerate(items):
             x = 395+165*i
             self.text(x, y+34, f"Book {i+1} · cal / share", 9, GREEN, True, True, 155)
             for j, row in enumerate(b["label"]["breakdown"]):
                 yy = y+62+26*j
                 if i == 0:
-                    self.box(49, yy-8, 9, 9, COLORS[j], 1)
+                    self.box(49, yy-8, 9, 9, COLORS[5-len(b["label"]["breakdown"])+j], 1)
                     self.text(66, yy, row["display"], 10)
                     self.box(40, yy+8, 532, .6, LINE)
                 val = lambda n: "<1" if not n and row["present"] else count(n)
@@ -158,7 +160,7 @@ class Report:
                     self.box(40, y+5, 532, .4, LINE)
                     y += pitch
                     offset += 1
-                self.text(40, y+3, "Bold numbers mark the highest rate and largest total. Sections round separately and exclude initial orientation.", 8.4)
+                self.text(40, y+3, "Bold numbers mark the highest rate and largest total. Sections round separately and include tagged setup.", 8.4)
                 y += 28
 
     def finish(self):

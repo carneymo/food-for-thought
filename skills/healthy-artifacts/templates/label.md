@@ -2,22 +2,26 @@
 
 Use this order. Begin with the title, without narration. Keep the summary to two plain sentences covering the artifact and reader task. No separate purpose, return, adoption or verdict fields.
 
-**[Title]**
+**[Title] · [Format] · [Purpose]**
 
-# [headline] cognitive calories
+**[Coverage · exact quantity and path]**
+# [headline] cognitive calories [for assessed portion only if partial]
 ### [rate_text] cal/min · [intensity] intensity
+
+For insufficient evidence use “Full effort unknown” and state the missing evidence. No fabricated strip or totals. For independent workflows start with a table of all paths and coverage. Never sum alternatives. Use a numeric headline for an explicit task, sole workflow or clear primary task (name it). Otherwise show labeled estimates per workflow instead of selecting a convenient sample. Always scope partial numbers before the reader sees them.
 
 [Strip and key]
 
-**[Purpose type]** · [format and size] · [time range] · ~[reference_share] of the illustrative 2,000-calorie reference
+[Size] · [time range] · ~[reference_share] of the illustrative 2,000-calorie reference
 
 [Two sentences. Add one scope line only when needed to distinguish a task, assumption, sample or exclusion.]
+
+[Effort by section or workflow when meaningful. Include intensity bars and numbers.]
 
 ### Cognitive Nutrition Facts
 
 | Where your effort goes | Calories | Share |
 |---|---:|---:|
-| 🟪 Getting oriented | | |
 | 🟦 Taking in information | | |
 | 🟩 Understanding | | |
 | 🟧 Connecting the dots | | |
@@ -25,7 +29,11 @@ Use this order. Begin with the title, without narration. Keep the summary to two
 
 **What drives the effort?** [One or two concrete sentences explaining the dominant demand and a surprising low or absent one.]
 
-[Conditional section or workflow table, then optional collective demand.]
+**🟪 Getting oriented** · [minutes and calories included in total. State what the reader must establish. Show reorientation and resumption separately when material.]
+
+**Discernment tax** — [Only for observed ambiguity. Name the precise ambiguity, extra work and evidence. Only quantify independently timed or explicitly modeled additional steps. Already included.]
+
+[Optional collective demand.]
 
 ### 🌱 Healthy habits
 
@@ -41,11 +49,7 @@ Use unrounded midpoint cost divided by midpoint minutes. Experimental bands in c
 
 ## Effort by section or workflow
 
-Default to a table when divisions help plan time, choose depth or locate a peak. Use meaningful sections in source order, slide groups, or independent reference tabs. Omit artificial splits, brief messages and unsupported estimates. Use actual steps for each group. Never spread a preexisting total across guessed rows. Run python3 scripts/sections.py with local JSON on stdin, optionally --ascii. Use the returned total for the headline and the Markdown table after composition. Example input:
-
-    {"sections":[{"title":"Scope","steps":[[1,2,0,1],[8,10,2,1]]},{"title":"Decisions","steps":[[2,3,4,3]]}]}
-
-Use four-factor profiles in real assessments. Include setup once in the first group, then each work step once. Round only for display. Identify a shorter path and its subtotal when useful, including prerequisites. For applications replace sections with workflows and add "selected":0 at top level for the first workflow (zero-based). Give each alternative its own setup and stopping point. Never sum alternatives. One supported path needs only a scoped headline. Describe known limits rather than inferring unobserved flows.
+Default to a table when divisions help plan time, choose depth or locate a peak. Use meaningful sections in source order, slide groups, or independent reference tabs. Omit artificial splits, brief messages and unsupported estimates. Use scripts/assess.py per protocol.md. Use the resulting sections table for each priced path. When a subtotal helps, include prerequisite work and exclusions. Use distinct labels for the fastest route and the whole task.
 
 ## Collective demand and habits
 
@@ -55,7 +59,7 @@ Choose zero to three habits, usually one or two. Omit the heading for zero. Labe
 
 ## Display rules
 
-Use color by default, including in a terminal unless the user or client indicates a limitation. Copy each row from `label.strip.rows` on its own line with Markdown hard breaks, outside code blocks. Add a small “1 square = 10 cognitive calories” key. Use the corresponding mark from `label.strip.marks` beside each activity in the table. The colored purpose icon is separate from the squares.
+Use only the four activity marks. Reserve purple for engagement. Never print literal HTML breaks. Use color by default, including in a terminal unless the user or client indicates a limitation. Copy each row from `label.strip.rows` on its own line with Markdown hard breaks, outside code blocks. Add a small “1 square = 10 cognitive calories” key. Use the corresponding mark from `label.strip.marks` beside each activity in the table. The colored purpose icon is separate from the squares.
 
 On a monochrome request, missing emoji or reported display issues, use numeric style 1. Render the spaced shapes in a plain fenced block and use “1 mark = 10 cognitive calories”. Match the table symbols and omit the purpose emoji. For ASCII-only use style 2. Reuse the same estimates when switching. Do not claim to detect the reader’s font. For screen readers or a no-visuals request omit marks and retain labeled numbers.
 

@@ -48,6 +48,19 @@ def assess(book):
             data["words"] = words
     out = evaluate(data)
     label = out["label"]
+    tagged = any("phases" in ch for ch in chapters)
+    if tagged:
+        from assess import phase_view
+        if "orientation" in book:
+            raise ValueError("Use chapter phases instead of legacy orientation.")
+        phases = []
+        for ch in chapters:
+            if len(ch.get("phases", [])) != len(ch["steps"]):
+                raise ValueError("Label each chapter step with one engagement phase.")
+            phases.extend(ch["phases"])
+        phase_view(out, phases, [[] for _ in phases])
+        label["phases"] = out["phases"]
+        label["long_form"]["strip"]["marks"] = label["long_form"]["strip"]["marks"][1:]
     parts = []
     if "parts" in book:
         start = 0
@@ -67,7 +80,10 @@ def assess(book):
         details.insert(0, ("Summary", clean(book["Purpose"])))
     if "Where to stop" in book and "Participant" not in book:
         details.append(("Participant", clean(book["Where to stop"])))
-    return dict(title=clean(book["title"]), author=clean(book["author"]),
+    coverage = book.get("coverage", "Unspecified")
+    if coverage not in ("Complete", "Estimated", "Partial", "Unspecified"):
+        raise ValueError("Use a scoped label when evidence is insufficient.")
+    return dict(coverage=coverage, title=clean(book["title"]), author=clean(book["author"]),
                 scope=clean(book["scope"]), details=details,
                 rows=rows, parts=parts, label=label, serving=label["long_form"],
                 time=display_range(out["shorter"]["total_minutes"],
@@ -92,8 +108,11 @@ def peaks(rows):
 def facts(b):
     s, l = b["serving"], b["label"]
     normalized = l.get("calories_per_1000_words")
-    return [
-        ("Full read", f'{count(s["words"])} words  /  {b["time"]} min  /  {l["servings"]} half hours  /  {l["range"]} cal'),
+    phase_lines = [(name, f'{v["minutes"]:.1f} min / {v["calories"]:.1f} cal (included)')
+                   for name,v in zip(("Getting oriented","Working","Reorienting","Resuming"),
+                                     l.get("phases",{}).values()) if v["minutes"] and name != "Working"]
+    return phase_lines + [
+        ("Assessed portion" if b["coverage"] == "Partial" else "Full read", f'{count(s["words"])} words  /  {b["time"]} min  /  {l["servings"]} half hours  /  {l["range"]} cal'),
         ("Typical half hour", f'{count(s["words_per_30"])} words  /  {l["mean_rate"]:.1f} cal per min' +
          (f'  /  {display_number(normalized)} cal per 1,000 words' if normalized else "")),
     ]
@@ -104,7 +123,9 @@ def markdown(books, ascii_only=False):
     for b in books:
         label = b["label"]
         print("\n##", b["title"], "·", b["author"])
-        print(f'\n# {count(b["serving"]["headline"])} cal per 30 min · {count(label["headline"])} cal for the whole work')
+        print("Coverage ·", b["coverage"])
+        unit = "assessed portion" if b["coverage"] == "Partial" else "whole work"
+        print(f'\n# {count(b["serving"]["headline"])} cal per 30 min · {count(label["headline"])} cal for the {unit}')
         print(f'### {label["rate_text"]} cal/min · {label["intensity"]} intensity\n')
         strip = b["serving"]["strip"]
         if not ascii_only:
@@ -115,7 +136,7 @@ def markdown(books, ascii_only=False):
         print(details.get("Summary", ""), b["scope"], "\n")
         for key, value in facts(b):
             print(f"**{key}** — {value}\n")
-        print("### Cognitive Nutrition Facts\n\n| Where your effort goes (whole book) | Calories | Share |")
+        print("### Cognitive Nutrition Facts\n\n| Where your effort goes (assessed scope) | Calories | Share |")
         print("|---|---:|---:|")
         for mark, r in zip(strip["marks"], label["breakdown"]):
             pct = "<1" if r["present"] and not r["percent"] else r["percent"]

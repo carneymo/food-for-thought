@@ -8,6 +8,8 @@ An eight-hour shift tells us little about the physical demands of a job. The sam
 
 Cognitive Nutrition is a way to discuss those demands. Healthy Artifacts is its first capability. It gives the recipient a practical answer to one question. **What could I understand in the next half hour, and what would it take out of me?**
 
+**Discernment preview · 1.5.0** — Start with “Assess the full artifact. Show coverage for each workflow.” Ask “Export the assessment diagnostics JSON” to check the inventory and replay the estimate. A partial estimate covers only the named portion. Getting oriented and repairing a misunderstanding both count inside the total. Duration anchors remain experimental.
+
 Healthy Artifacts v1.5 shows total effort and intensity together. Ask “Where does the effort go?” for a plain-language breakdown, section bars where useful and up to three healthy habits. For tools, compare independent workflows. Readers decide what deserves their time.
 
 ## Chapter reports
@@ -26,7 +28,7 @@ Detailed reasoning metrics remain available on request.
 
 The headline is a rounded midpoint. **Sustained complex reasoning** adds up the minutes spent on complex or harder comprehension, integration and judgment. Its percentage describes their share of all calories. The minutes can occur in separate stretches and already count toward the total.
 
-Each colored square represents 10 cognitive calories. The table doubles as the key. Ask for “monochrome”, “ASCII” or “no visuals” if your client renders emoji poorly. Long strips stop at 900 calories (six standard rows or three wide rows) and show the remaining cost numerically. A five-row table divides that estimate among getting oriented, taking in information, understanding, connecting the dots, and evaluating & deciding. Each minute counts once. The range stays visible. Ask for the detailed breakdown to see the activities, optional sections, overlapping demands when estimated and separate cost of critical review. Zero indicates that no phase was primarily spent on that activity.
+Each colored square represents 10 cognitive calories. The table doubles as the key. Ask for “monochrome”, “ASCII” or “no visuals” if your client renders emoji poorly. Long strips stop at 900 calories (six standard rows or three wide rows) and show the remaining cost numerically. Four rows separate taking in information, understanding, connecting the dots, and evaluating & deciding. Purple identifies orientation separately. Each minute counts once. The range stays visible. Ask for the detailed breakdown to see the activities, optional sections, overlapping demands when estimated and separate cost of critical review. Zero indicates that no phase was primarily spent on that activity.
 
 The same label applies to human-written and AI-generated documents, including PRDs, designs, PDFs, Markdown, reports and presentations. It estimates the effort of the reader's task. Use the available content to choose a path through a spreadsheet or interactive application.
 

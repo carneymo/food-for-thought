@@ -50,7 +50,7 @@ class ReadingTests(unittest.TestCase):
         self.assertEqual(scale_for([first, assess(self.source)]), 66)
 
     def test_refuse_duplicate_orientation(self):
-        self.source["chapters"][1]["steps"].insert(0, self.source["orientation"])
+        self.source["chapters"][1]["steps"].insert(0, [0.2,0.4,0,[1,1,1,1]])
         with self.assertRaises(ValueError):
             assess(self.source)
 

@@ -218,3 +218,7 @@ Use the same task and reader when comparing versions. If a revision halves the e
 ## Leave value to the reader
 
 Cognitive Nutrition describes the demands placed on human attention. Each person determines whether those demands are worth accepting. When the work requires sustained thought, improve the conditions for doing it. A guided introduction or a protected decision session may help more than cutting essential detail.
+
+## The discernment tax
+
+A reader may understand the subject and still have to reconstruct what a badge means, find a missing comparison or work out what a vote commits them to. This extra work is part of the effort of using the artifact. A clear heading may reveal the subject in seconds while the first independent decision takes much longer. Measure both where possible. Count each minute once, including any time spent repairing an earlier interpretation.

@@ -4,7 +4,7 @@ These rates are experimental anchors for comparing tasks. A 30-minute block and 
 
 ## Define a serving before assigning rates
 
-Name the reader, action, quantity and stopping point. A serving is the task priced. Report the equivalent number of 30-minute blocks separately. Default to one complete substantive read by a domain-familiar first-time reader, including review of the stated limits. A brief lookup, negotiating agreement, verifying external evidence, accepting a proposal and carrying out instructions are separate jobs. For a tool, price one representative first use and specify how many items. Count orientation once. For optional material, preserve a core subtotal for detail.
+Name the reader, action, quantity and stopping point. A serving is the task priced. Report the equivalent number of 30-minute blocks separately. Default to one complete substantive read by a domain-familiar first-time reader, including review of the stated limits. A brief lookup, negotiating agreement, verifying external evidence, accepting a proposal and carrying out instructions are separate jobs. For tools follow protocol.md. Charge each actual event once, including repeated orientation. For optional material, preserve a core subtotal for detail.
 
 Estimate two plausible durations per step. Build from the visible path. Start around 180–240 words/min for easy prose, 110–180 for technical explanations and 60–110 for close analysis. Allow fractions of a minute for headings or an obvious route. Allow extra minutes only for distinct work, such as matching a disputed case across tables. Do not charge for reasoning twice when the close read includes it. Check the implied pace. Longer work can be easy.
 
@@ -12,13 +12,13 @@ Measure **first insight** from entry to the earliest useful fact or distinction 
 
 ## Price each step
 
-Use numeric steps of `[short minutes, long minutes, activity, [interaction, context, recursion, knowledge]]`. Rate each factor from 1 to 5 for **this reader on this step**. Orientation (0) may appear only first. Set insight_after to the 1-based work step ending at first insight, excluding orientation. Omit if unknown.
+Use numeric steps of `[short minutes, long minutes, activity, [interaction, context, recursion, knowledge]]`. Rate each factor from 1 to 5 for **this reader on this step**. Activity 0 is reserved for legacy replays. For every new step use 1–4 and tag its engagement phase separately. Set insight_after to the 1-based work step ending at first insight, excluding orientation. Omit if unknown.
 
 Choose the primary activity. Use the **highest sustained factor** as the difficulty level. Each level increases the activity's base rate by 1.5× over the preceding level. The four factors often describe the same struggle. Never multiply or add them together. Keep the exact rate until display.
 
 | Activity | 1 Simple | 2 Moderate | 3 Complex | 4 Exceptional | 5 Extreme |
 |---|---:|---:|---:|---:|---:|
-| 0 Orientation · find a starting point | 3 | 4.5 | 6.75 | 10.125 | 15.1875 |
+| 0 Legacy replay only | 3 | 4.5 | 6.75 | 10.125 | 15.1875 |
 | 1 Consumption · take in facts | 5 | 7.5 | 11.25 | 16.875 | 25.3125 |
 | 2 Comprehension · explain meaning | 8 | 12 | 18 | 27 | 40.5 |
 | 3 Integration · connect pieces | 10 | 15 | 22.5 | 33.75 | 50.625 |
@@ -49,7 +49,7 @@ For optional overlapping reasoning measures use six fields on every work step. A
 
 Sum minutes for comprehension, integration and judgment (activities 2–4) at difficulty 3–5. Use each step's midpoint. These are cumulative minutes across the serving. Several separate stretches can contribute. Never infer uninterrupted focus. Rate demanding navigation and scanning under their own activities. If a reader must infer what unfamiliar labels mean or reconcile competing statuses, price that portion as reasoning.
 
-Divide the qualifying midpoint calories by the full unrounded midpoint calories including orientation. This is the share of effort spent reasoning at those levels. It is already in the total. Copy `label.complex_reasoning.display`. When calculating by hand use whole minutes and percentage points rounded half up, <1 for positive values below one, and >99 for a partial share above 99%. Use 0 for known absence and unknown for missing evidence.
+Divide the qualifying midpoint calories by the full unrounded midpoint calories including orientation. This is the share of effort spent reasoning at those levels. It is already in the total. Keep this in diagnostics only. When calculating by hand use whole minutes and percentage points rounded half up, <1 for positive values below one, and >99 for a partial share above 99%. Use 0 for known absence and unknown for missing evidence.
 
 ## Run and interpret
 
