@@ -2,6 +2,8 @@
 
 ## Healthy Artifacts v1.5.0
 
+- Use rounded planning times and compact labels. Render section and chapter intensity as PNGs with highlighted peaks or numeric fallback. Keep ranges in diagnostics.
+
 - Inventory static materials, separate engagement phases from activities and report coverage per workflow. Estimate recurring units from evidence, with optional local JSON diagnostics and repeatability checks.
 
 - Show intensity and total effort, plain-language composition and targeted healthy habits.

@@ -9,7 +9,9 @@ We've made information extraordinarily easy to produce. How hard is it to digest
 
 [**Cognitive Nutrition**](docs/philosophy.md) explores how people absorb information, exercise judgment and sustain demanding work. Its first practical application is [Healthy Artifacts](skills/healthy-artifacts/README.md), a Claude skill that helps readers decide where to spend their attention.
 
-**Discernment preview · 1.5.0** — Start with “Assess the full artifact. Show coverage for each workflow.” Ask “Export the assessment diagnostics JSON” to check the inventory and replay the estimate. A partial estimate covers only the named portion. Getting oriented and repairing a misunderstanding both count inside the total. Duration anchors remain experimental.
+**Compact preview · 1.5.0** — Plan with rounded times. On image-capable clients the skill can render intensity charts using local Pillow and DejaVu Sans or Liberation Sans. Numeric tables highlight the same peaks elsewhere.
+
+**Assessment** — Start with “Assess the full artifact. Show coverage for each workflow.” Ask “Export the assessment diagnostics JSON” to check the inventory and replay the estimate. A partial estimate covers only the named portion. Getting oriented and repairing a misunderstanding both count inside the total. Duration anchors remain experimental.
 
 Healthy Artifacts v1.5 shows total effort and intensity together. Ask “Where does the effort go?” for a plain-language breakdown, section bars where useful and up to three healthy habits. For tools, compare independent workflows. Readers decide what deserves their time.
 

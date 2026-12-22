@@ -1,22 +1,20 @@
 # Default label
 
-Use this order. Begin with the title, without narration. Keep the summary to two plain sentences covering the artifact and reader task. No separate purpose, return, adoption or verdict fields.
+Start with the title. No preamble or process narration. Keep the whole default to at most 75 prose words outside headings, tables, chart and numeric lines. Explain only what helps a reader decide how to engage. No purpose-fit verdict, limits section, estimated-range footer, half-hour block count, repeated workflow summary or generic disclaimer. Save the bounds, caveats and calculation details for requested diagnostics. Preserve any fact that changes the meaning of the number directly beside it.
 
 **[Title] · [Format] · [Purpose]**
 
-**[Coverage · exact quantity and path]**
-# [headline] cognitive calories [for assessed portion only if partial]
-### [rate_text] cal/min · [intensity] intensity
+**[Coverage · task and quantity]**
+# ~[headline] cognitive calories
+### [rate_text] cal/min · [intensity] intensity · ~[time]
 
-For insufficient evidence use “Full effort unknown” and state the missing evidence. No fabricated strip or totals. For independent workflows start with a table of all paths and coverage. Never sum alternatives. Use a numeric headline for an explicit task, sole workflow or clear primary task (name it). Otherwise show labeled estimates per workflow instead of selecting a convenient sample. Always scope partial numbers before the reader sees them.
+[Composition squares and short key]
 
-[Strip and key]
+[One sentence, at most 22 words, on what the reader does. No restatement of counts.]
 
-[Size] · [time range] · ~[reference_share] of the illustrative 2,000-calorie reference
+[If several paths, one compact table of workflow, coverage, approximate time and calories only. Never sum alternatives. Choose the explicitly requested or clear primary task for the headline. If none dominates, lead with the table. Always name a partial scope BEFORE its number. Insufficient evidence gets “Full effort unknown” instead of a fabricated estimate.]
 
-[Two sentences. Add one scope line only when needed to distinguish a task, assumption, sample or exclusion.]
-
-[Effort by section or workflow when meaningful. Include intensity bars and numbers.]
+[Effort by section chart for the main task when useful. No paragraph explaining the chart.]
 
 ### Cognitive Nutrition Facts
 
@@ -27,19 +25,23 @@ For insufficient evidence use “Full effort unknown” and state the missing ev
 | 🟧 Connecting the dots | | |
 | 🟥 Evaluating & deciding | | |
 
-**What drives the effort?** [One or two concrete sentences explaining the dominant demand and a surprising low or absent one.]
+**🟪 Getting oriented** · ~[phase_times.orient] · [rounded calories] cal included
 
-**🟪 Getting oriented** · [minutes and calories included in total. State what the reader must establish. Show reorientation and resumption separately when material.]
+**Discernment tax** · [One short sentence naming a concrete detour and its cause. If separately priced, include rounded time or calories once. Otherwise omit the number.]
 
-**Discernment tax** — [Only for observed ambiguity. Name the precise ambiguity, extra work and evidence. Only quantify independently timed or explicitly modeled additional steps. Already included.]
-
-[Optional collective demand.]
+[If there is no detour, use one short sentence explaining an unexpected high or zero share only when the table needs it. Include collective demand only on request.]
 
 ### 🌱 Healthy habits
 
-**[Role]** — [Specific action.]
+**[Role]** — [One concrete action, 15 words or fewer. Usually one or two habits, never more than three. Omit the heading when none.]
 
-*Estimated range [range] cognitive calories.*
+Stop after the last useful habit. In diagnostics, preserve the full evidence, ranges and calculator inputs.
+
+## Time and graphics
+
+Use result.time and phase_times, including units. Numbers come from the central estimate rounded for planning. No decimals in durations. Examples include 30 sec, 1 min, 5 min, 1 hr and 1 hr 15 min. Rates retain meaningful precision. Never recompute calories from rounded times. Keep ranges only on request.
+
+Use --charts with a new local directory. For image-capable clients show the generated chart PNG inline using the client's supported image output. Never substitute a file path, duplicate table or ASCII, block or emoji bars. When images are unavailable use the returned numeric sections table with bold peak values. This rule applies to intensity only. Retain the colored composition squares.
 
 ## Interpret the evidence
 
@@ -49,13 +51,13 @@ Use unrounded midpoint cost divided by midpoint minutes. Experimental bands in c
 
 ## Effort by section or workflow
 
-Default to a table when divisions help plan time, choose depth or locate a peak. Use meaningful sections in source order, slide groups, or independent reference tabs. Omit artificial splits, brief messages and unsupported estimates. Use scripts/assess.py per protocol.md. Use the resulting sections table for each priced path. When a subtotal helps, include prerequisite work and exclusions. Use distinct labels for the fastest route and the whole task.
+Default to a table when divisions help plan time, choose depth or locate a peak. Use meaningful sections in source order, slide groups, or independent reference tabs. Omit artificial splits, brief messages and unsupported estimates. Use scripts/assess.py per protocol.md. Show only the primary section chart by default. When a subtotal helps, include prerequisite work and exclusions. Use distinct labels for the fastest route and the whole task.
 
 ## Collective demand and habits
 
-Only with supplied or evidenced reach, show estimated readers × individual effort and combined reader time. Distinguish reach, assumed readership and observed participation. Round expected readers once and disclose the assumption. Membership alone supports only a clearly labeled full-readership scenario. Never infer personal attention or evaluate employees.
+Only on request with supplied or evidenced reach, show estimated readers × individual effort and combined reader time. Distinguish reach, assumed readership and observed participation. Round expected readers once and disclose the assumption. Membership alone supports only a clearly labeled full-readership scenario. Never infer personal attention or evaluate employees.
 
-Choose zero to three habits, usually one or two. Omit the heading for zero. Label each Creator, Participant or Facilitator. Roles may repeat. Tie each action to evidence in one or two sentences. Reinforce existing strengths, suggest a shared walkthrough or protect time for necessary reasoning. Skip generic advice and forced simplification.
+Choose zero to three habits, usually one or two. Omit the heading for zero. Label each Creator, Participant or Facilitator. Roles may repeat. Tie each action to evidence in one sentence. Reinforce existing strengths, suggest a shared walkthrough or protect time for necessary reasoning. Skip generic advice and forced simplification.
 
 ## Display rules
 

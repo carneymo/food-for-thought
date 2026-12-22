@@ -5,7 +5,8 @@ import math
 import sys
 from pathlib import Path
 
-from calculate import evaluate, display_range, display_number
+from calculate import evaluate, display_number
+from presentation import duration, time_for, table, chart
 
 FIELDS = ("Summary", "What drives the effort?", "Creator", "Participant", "Facilitator")
 
@@ -25,8 +26,7 @@ def measure(chapter):
     if words is not None and (type(words) is not int or words < 0):
         raise ValueError("Chapter words must be a nonnegative integer or null.")
     return dict(title=clean(chapter["title"]), words=words,
-                minutes=display_range(out["shorter"]["total_minutes"],
-                                      out["longer"]["total_minutes"], 1),
+                minutes=time_for(out),
                 rate=out["label"]["mean_rate"], calories=out["label"]["headline"],
                 cost=sum(out[x]["total_calories"] for x in ("shorter", "longer")) / 2)
 
@@ -86,8 +86,7 @@ def assess(book):
     return dict(coverage=coverage, title=clean(book["title"]), author=clean(book["author"]),
                 scope=clean(book["scope"]), details=details,
                 rows=rows, parts=parts, label=label, serving=label["long_form"],
-                time=display_range(out["shorter"]["total_minutes"],
-                                   out["longer"]["total_minutes"], 1))
+                time=time_for(out))
 
 
 def scale_for(books):
@@ -108,19 +107,19 @@ def peaks(rows):
 def facts(b):
     s, l = b["serving"], b["label"]
     normalized = l.get("calories_per_1000_words")
-    phase_lines = [(name, f'{v["minutes"]:.1f} min / {v["calories"]:.1f} cal (included)')
+    phase_lines = [(name, f'{duration(v["minutes"])} / {v["calories"]:.0f} cal (included)')
                    for name,v in zip(("Getting oriented","Working","Reorienting","Resuming"),
                                      l.get("phases",{}).values()) if v["minutes"] and name != "Working"]
     return phase_lines + [
-        ("Assessed portion" if b["coverage"] == "Partial" else "Full read", f'{count(s["words"])} words  /  {b["time"]} min  /  {l["servings"]} half hours  /  {l["range"]} cal'),
+        ("Assessed portion" if b["coverage"] == "Partial" else "Full read", f'{count(s["words"])} words  /  ~{b["time"]}'),
         ("Typical half hour", f'{count(s["words_per_30"])} words  /  {l["mean_rate"]:.1f} cal per min' +
          (f'  /  {display_number(normalized)} cal per 1,000 words' if normalized else "")),
     ]
 
 
-def markdown(books, ascii_only=False):
+def markdown(books, ascii_only=False, charts=None):
     scale = scale_for(books)
-    for b in books:
+    for index, b in enumerate(books, 1):
         label = b["label"]
         print("\n##", b["title"], "·", b["author"])
         print("Coverage ·", b["coverage"])
@@ -146,17 +145,16 @@ def markdown(books, ascii_only=False):
         for title, rows in [("Parts", b["parts"]), ("Chapters", b["rows"])]:
             if not rows:
                 continue
-            print(f"### {title}\n\n| Section | Words | Minutes | Intensity | Cal/min | Calories |")
-            print("|---|---:|---:|:---|---:|---:|")
-            for row in rows:
-                n = max(1, int(12 * row["rate"] / scale + .5))
-                bar = ("#" if ascii_only else "█") * n + ("." if ascii_only else "░") * (12-n)
-                print("|", row["title"].replace("|", r"\|"), "|", count(row["words"]),
-                      "|", row["minutes"], "|", "`"+bar+"`", "|", f'{row["rate"]:.1f}',
-                      "|", count(row["calories"]), "|")
-            print(f"\nBars show 0–{scale} cal/min. Section totals round independently.\n")
-            print("Highest rate —", max(rows, key=lambda r: r["rate"])["title"],
-                  "· Largest total —", max(rows, key=lambda r: r["cost"])["title"])
+            if charts and not ascii_only:
+                try:
+                    charts.mkdir(parents=True, exist_ok=True)
+                    dest = charts / f"{title.lower()}-{index}.png"
+                    chart(rows, dest, title, scale, words=True)
+                    print(f"![{title}]({dest})")
+                    continue
+                except (ImportError, OSError, ValueError):
+                    pass
+            print(table(rows, title, words=True))
         habits = [(k, v) for k, v in b["details"] if k in FIELDS[2:]]
         if habits:
             print("\n### Healthy habits\n")
@@ -168,6 +166,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("input", type=Path)
     parser.add_argument("--pdf", type=Path)
+    parser.add_argument("--charts", type=Path)
     parser.add_argument("--ascii", action="store_true")
     args = parser.parse_args()
     try:
@@ -180,6 +179,6 @@ if __name__ == "__main__":
             from reading_pdf import render
             render(items, args.pdf)
         else:
-            markdown(items, args.ascii)
+            markdown(items, args.ascii, args.charts)
     except (ValueError, KeyError, IndexError, TypeError, OSError, ImportError) as exc:
         sys.exit(f"Reading report: {exc}")

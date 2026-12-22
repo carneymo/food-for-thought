@@ -141,7 +141,7 @@ class Report:
                 y += 39
                 self.box(40, y-14, 532, 20, PALE)
                 self.text(46, y, "Section", 9, GREEN, True)
-                for x, key in zip([314,400,495,565], ["Words", "Minutes", "Cal/min", "Calories"]):
+                for x, key in zip([314,400,495,565], ["Words", "Time", "Cal/min", "Calories"]):
                     self.text(x, y, key, 9, GREEN, True, True)
                 y += 21
                 while offset < len(rows) and y <= 705:
