@@ -116,8 +116,8 @@ class IntensityTests(unittest.TestCase):
             model = json.loads(re.search(r"^`(\{.*\})`$", text, re.M)[1])
             label = evaluate(model)["label"]
             self.assertTrue(text.startswith("**"))
-            self.assertIn("**Serving**", text)
-            self.assertEqual("**Adoption**" in text, path.stem == "application")
-            self.assertIn(label["servings"] + " × 30 min", text)
+            self.assertIn(label["rate_text"] + " cal/min · " + label["intensity"], text)
+            self.assertIn("Where your effort goes", text)
+            self.assertEqual("Healthy habits" in text, path.stem != "brief")
             self.assertIn(label["range"] + " cognitive calories", text)
             self.assertIn(label["reference_share"] + " of the", text)

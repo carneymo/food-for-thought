@@ -49,13 +49,14 @@ class LabelTests(unittest.TestCase):
             data = json.loads(re.search(r"^`(\{.*\})`$", text, re.M)[1])
             label = evaluate(data)["label"]
             self.assertEqual(public.splitlines()[2], f"# {label['headline']:,} cognitive calories")
-            self.assertIn("Purpose fit · ", public)
+            self.assertNotIn("Purpose fit", public)
+            self.assertIn("What drives the effort?", public)
             self.assertEqual(public.count("\n|---"), 1)
             strip = label["strip"]
             for line in strip["rows"]:
                 self.assertIn(line, public)
             for mark, row in zip(strip["marks"], label["breakdown"]):
                 pct = "<1" if row["present"] and not row["percent"] else row["percent"]
-                self.assertIn(f"| {mark} {row['operation']} | {row['calories']:,} | {pct}% |", public)
+                self.assertIn(f"| {mark} {row['display']} | {row['calories']:,} | {pct}% |", public)
             self.assertEqual(sum(r["percent"] for r in label["breakdown"]), 100)
             self.assertEqual(sum(r["calories"] for r in label["breakdown"]), label["headline"])

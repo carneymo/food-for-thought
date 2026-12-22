@@ -61,7 +61,7 @@ JSON
 
 For new assessments use steps exclusively. The older work, orientation and operations fields replay historical inputs only. Never mix formats.
 
-Use the calculator's label fields for headline, reference_share, servings (30-minute equivalents), density, mean_rate, range, breakdown and strip. Round mean_rate half up to an integer. For times below a minute use readable seconds or a fraction. Preserve meaningful bounds. Use unknown for insufficient evidence. Include only the requested coverage.
+Use the calculator's label fields for headline, reference_share, servings (30-minute equivalents), density, mean_rate, range, breakdown and strip. Use rate_text and intensity for display. Keep density for historical comparisons. For times below a minute use readable seconds or a fraction. Preserve meaningful bounds. Use unknown for insufficient evidence. Include only the requested coverage.
 
 If execution is unavailable, calculate each scenario independently:
 

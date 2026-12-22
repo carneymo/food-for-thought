@@ -1,5 +1,14 @@
 # Releases
 
+## Healthy Artifacts v1.5.0
+
+- Show intensity and total effort, plain-language composition and targeted healthy habits.
+- Compare measured sections and independent workflows. Show collective demand when supported. Readers decide value.
+
+## Healthy Artifacts v1.4.0
+
+- Add default chapter intensity tables, optional part summaries and on-request PDF export for one book or a comparison.
+
 ## Healthy Artifacts v1.3.0
 
 - Lead book assessments with a representative half hour. Include effort per 1,000 words, cognitive continuity and resumption effort.

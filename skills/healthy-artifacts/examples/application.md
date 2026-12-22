@@ -1,6 +1,7 @@
 **Library repairs**
 
 # 100 cognitive calories
+### 12.2 cal/min · Moderate intensity
 
 🟪🟦🟦🟥🟥 🟥🟥🟥🟥🟥
 
@@ -8,35 +9,29 @@
 
 **⚙️ Application** · Repair request tool · 6–10 min · ~5% of the 2,000-calorie reference
 
-**Serving** — A volunteer finds one book and prepares one repair note.
-
-**Sustained complex reasoning** — 0 min total · 0% of calories
-
-**Purpose** — Report one damaged book to the responsible librarian.
-
-**Why you might care** — A volunteer can route a request without searching a directory.
-
-**Return** — The tool identifies the recipient. Most of the effort goes into choosing what the librarian needs to know.
-
-**Purpose fit · Sufficient** — The form shows the intended recipient and the information needed to prepare a note.
-
-**Adoption** — Confirm whether this replaces the spreadsheet before onboarding volunteers. Delivery was not tested.
+A volunteer finds one book and prepares one repair note. A volunteer can route a request without searching a directory.
 
 ### Cognitive Nutrition Facts
 
-First insight in 3–5 min — the record identifies the recipient · 0.2–0.3 × 30 min · Low friction
-
-| Primary cognitive demand | Calories | Share |
+| Where your effort goes | Calories | Share |
 |---|---:|---:|
-| 🟪 Orientation | 7 | 7% |
-| 🟦 Information consumption | 19 | 19% |
-| 🟩 Comprehension | 0 | 0% |
-| 🟧 Integration | 0 | 0% |
-| 🟥 Judgment | 74 | 74% |
+| 🟪 Getting oriented | 7 | 7% |
+| 🟦 Taking in information | 19 | 19% |
+| 🟩 Understanding | 0 | 0% |
+| 🟧 Connecting the dots | 0 | 0% |
+| 🟥 Evaluating & deciding | 74 | 74% |
 
-*Accessible · ~12 cal/min · Estimated range 74–122 cognitive calories · 0% means no separate step.*
+**What drives the effort?** The tool identifies the recipient. Most of the effort goes into choosing what the librarian needs to know. Delivery was not tested.
+
+### 🌱 Healthy habits
+
+**Creator** — Demonstrate one repair request and explain when volunteers can stop using the spreadsheet.
+
+*Estimated range 74–122 cognitive calories.*
 
 ---
+
+First insight in 3–5 min — the record identifies the recipient · 0.2–0.3 × 30 min · Low friction
 
 For maintainers only. Exclude the inputs and exact totals from the default label.
 

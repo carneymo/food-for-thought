@@ -25,4 +25,4 @@ For recurring references, distinguish the lifetime of the representation from it
 
 ## Application output
 
-For an operational tool, name the users and the exact first transaction under Serving. Check onboarding, source reliability and authority, correction and maintenance or regeneration, and the shared workflow it would replace. Show an **Adoption** line with the most material supported finding and a useful next step. If evidence is missing, say what was unverified. Keep this separate from purpose fit for a bounded individual task. Include repeated-use cost only if it can be distinguished. Never demand a deployment plan for a demonstration.
+Name the assessed transaction and exact stopping point. Consider a guided walkthrough of one real scenario, what participants should record and how others use the result. Put a material adoption concern in a specific healthy habit. Disclose unverified behavior when relevant.

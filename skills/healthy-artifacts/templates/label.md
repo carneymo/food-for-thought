@@ -1,46 +1,57 @@
-# Default · one compact label per artifact
+# Default label
 
-For long-form reading follow long-form.md instead. For substantial prose with a reliable count append the rounded label.calories_per_1000_words to the first insight line.
+Use this order. Begin with the title, without narration. Keep the summary to two plain sentences covering the artifact and reader task. No separate purpose, return, adoption or verdict fields.
 
-Begin directly with the title and the calorie count in the largest heading. The first screen must work on its own. Use the format below, with one sentence per field. Keep prose under 85 words. Include exactly one compact table. Do not announce your process. No unsolicited critique, workflow questions or offer of more help.
-
-**[Artifact title]**
+**[Title]**
 
 # [headline] cognitive calories
+### [rate_text] cal/min · [intensity] intensity
 
-[Calculator strip, then a small scale key]
+[Strip and key]
 
-**[symbol] [purpose type]** · [format] · [time range] · [approximate share] of the 2,000-calorie reference
+**[Purpose type]** · [format and size] · [time range] · ~[reference_share] of the illustrative 2,000-calorie reference
 
-**Serving** — [Reader, task, quantity and stopping point. Exclude any costly next action.]
-
-**Sustained complex reasoning** — [label.complex_reasoning.display]
-
-**Purpose** — [Specific outcome of this artifact.]
-
-**Why you might care** — [How this helps this reader.]
-
-**Return** — [What the reader can now see or do and why it costs this much.]
-
-**Purpose fit · [status]** — [Evidence tied to the stated promise. Separate draft status and intentional scope limits from actual missing information.]
-
-[Applications only: **Adoption** — one material workflow finding and next step.]
+[Two sentences. Add one scope line only when needed to distinguish a task, assumption, sample or exclusion.]
 
 ### Cognitive Nutrition Facts
 
-[First insight in time — substantive takeaway that advances this purpose] · [30-minute block equivalents] · [low/moderate/high presentation friction]
-
-| Primary cognitive demand | Calories | Share |
+| Where your effort goes | Calories | Share |
 |---|---:|---:|
-| 🟪 Orientation | [cal] | [%] |
-| 🟦 Information consumption | [cal] | [%] |
-| 🟩 Comprehension | [cal] | [%] |
-| 🟧 Integration | [cal] | [%] |
-| 🟥 Judgment | [cal] | [%] |
+| 🟪 Getting oriented | | |
+| 🟦 Taking in information | | |
+| 🟩 Understanding | | |
+| 🟧 Connecting the dots | | |
+| 🟥 Evaluating & deciding | | |
 
-*[Density] · ~[mean] cal/min · Estimated range [low–high] cognitive calories*
+**What drives the effort?** [One or two concrete sentences explaining the dominant demand and a surprising low or absent one.]
 
-Use the calculator's label. Always show the reasoning line on a full label, including zero. It sums all qualifying stretches, which may be separated. Use “Unknown” if the steps cannot be rated. Never infer this line from an older headline or composition percentages. The headline is for the whole stated task. When partial, name the measured scope beside it. If cost cannot be supported, say “Effort unknown” and omit unsupported fields and table. Leave the reader free to decide. For a time limit give the likely stopping point within the Return line. For a reference include a short lookup time only if supported. Name one useful fact at that point. When a primary activity has a zero share, append “0% means no separate step.” to the range line once. When a tiny nonzero allocation rounds to zero, use <1 for the affected cell instead. Use the same layout per item when asked for default previews. For a headline-only request stop before the table.
+[Conditional section or workflow table, then optional collective demand.]
+
+### 🌱 Healthy habits
+
+**[Role]** — [Specific action.]
+
+*Estimated range [range] cognitive calories.*
+
+## Interpret the evidence
+
+Use breakdown.display in order. Understanding means grasping one idea. Connecting the dots relates ideas or prior knowledge. Evaluating & deciding weighs evidence, choices or consequences. Check whether a zero reflects absent work, a connection already made for the reader or work embedded in another step. Never double-count. Use <1% when positive but rounded to zero. Avoid generic definitions in the output.
+
+Use unrounded midpoint cost divided by midpoint minutes. Experimental bands in cal/min are 🟢 Very low below 8, 🟢 Low from 8, 🔵 Moderate from 12, 🟡 High from 16, 🟠 Very high from 20 and 🔴 Extreme from 25. Prefix intensity with its dot when color is available. For substantial prose with reliable counts add cal per 1,000 words.
+
+## Effort by section or workflow
+
+Default to a table when divisions help plan time, choose depth or locate a peak. Use meaningful sections in source order, slide groups, or independent reference tabs. Omit artificial splits, brief messages and unsupported estimates. Use actual steps for each group. Never spread a preexisting total across guessed rows. Run python3 scripts/sections.py with local JSON on stdin, optionally --ascii. Use the returned total for the headline and the Markdown table after composition. Example input:
+
+    {"sections":[{"title":"Scope","steps":[[1,2,0,1],[8,10,2,1]]},{"title":"Decisions","steps":[[2,3,4,3]]}]}
+
+Use four-factor profiles in real assessments. Include setup once in the first group, then each work step once. Round only for display. Identify a shorter path and its subtotal when useful, including prerequisites. For applications replace sections with workflows and add "selected":0 at top level for the first workflow (zero-based). Give each alternative its own setup and stopping point. Never sum alternatives. One supported path needs only a scoped headline. Describe known limits rather than inferring unobserved flows.
+
+## Collective demand and habits
+
+Only with supplied or evidenced reach, show estimated readers × individual effort and combined reader time. Distinguish reach, assumed readership and observed participation. Round expected readers once and disclose the assumption. Membership alone supports only a clearly labeled full-readership scenario. Never infer personal attention or evaluate employees.
+
+Choose zero to three habits, usually one or two. Omit the heading for zero. Label each Creator, Participant or Facilitator. Roles may repeat. Tie each action to evidence in one or two sentences. Reinforce existing strengths, suggest a shared walkthrough or protect time for necessary reasoning. Skip generic advice and forced simplification.
 
 ## Display rules
 

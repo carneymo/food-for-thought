@@ -214,3 +214,7 @@ A serving is the task being estimated. Divide total minutes by 30 to express its
 The 2,000-unit reference gives readers a common denominator. It has no validated relationship to anyone's daily capacity. A share above 100% is possible. It tells us nothing about exhaustion or safe surge limits.
 
 Use the same task and reader when comparing versions. If a revision halves the effort but hides the exception that changes the decision, we have lost value. If it makes the same exception easier to see, we have improved the work.
+
+## Leave value to the reader
+
+Cognitive Nutrition describes the demands placed on human attention. Each person determines whether those demands are worth accepting. When the work requires sustained thought, improve the conditions for doing it. A guided introduction or a protected decision session may help more than cutting essential detail.
