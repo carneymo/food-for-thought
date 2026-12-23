@@ -42,11 +42,9 @@ class SustainedTests(unittest.TestCase):
         x = evaluate({"work": [[10, 20, 30]], "operations": [4]})
         self.assertNotIn("complex_reasoning", x["label"])
 
-    def test_examples_show_one_line_after_serving(self):
+    def test_examples_keep_reasoning_available_in_details(self):
         for path in (ROOT / "examples").glob("*.md"):
             body = path.read_text(encoding="utf8")
             data = json.loads(re.search(r"^`(\{.*\})`$", body, re.M)[1])
-            display = evaluate(data)["label"]["complex_reasoning"]["display"]
-            self.assertEqual(body.count("**Sustained complex reasoning**"), 1)
-            self.assertIn("**Sustained complex reasoning** — " + display,
-                          body.split("**Serving**")[1].split("**Purpose**")[0])
+            self.assertTrue(evaluate(data)["label"]["complex_reasoning"]["display"])
+            self.assertNotIn("Sustained complex reasoning", body.split("\n---")[0])

@@ -1,5 +1,18 @@
 # Releases
 
+## Healthy Artifacts v1.5.0
+
+- Cap proportional composition at five rows and show four intensity bands with one to four squares, human-readable times and transferable habits. Reserve continuous bars for PDFs. Keep phase costs, alternative workflows and ranges in diagnostics.
+
+- Inventory static materials, separate engagement phases from activities and report coverage per workflow. Estimate recurring units from evidence, with optional local JSON diagnostics and repeatability checks.
+
+- Show intensity and total effort, plain-language composition and targeted healthy habits.
+- Compare measured sections and independent workflows. Show collective demand when supported. Readers decide value.
+
+## Healthy Artifacts v1.4.0
+
+- Add default chapter intensity tables, optional part summaries and on-request PDF export for one book or a comparison.
+
 ## Healthy Artifacts v1.3.0
 
 - Lead book assessments with a representative half hour. Include effort per 1,000 words, cognitive continuity and resumption effort.

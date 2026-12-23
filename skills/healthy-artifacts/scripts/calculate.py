@@ -1,4 +1,4 @@
-"""Healthy Artifacts v1.3. Read one numerical model from stdin and print JSON."""
+"""Healthy Artifacts v1.5. Read one numerical model from stdin and print JSON."""
 import json
 import math
 import sys
@@ -52,6 +52,23 @@ def work_phase(p):
 
 OPERATIONS = ("Orientation", "Information consumption", "Comprehension",
               "Integration", "Judgment")
+
+
+DISPLAY = ("Getting oriented", "Taking in information", "Understanding",
+           "Connecting the dots", "Evaluating & deciding")
+
+
+def intensity(rate):
+    return ("Very low", "Low", "Moderate", "High", "Very high", "Extreme")[
+        sum(rate >= edge for edge in (8, 12, 16, 20, 25))]
+
+
+def rate_text(rate):
+    for digits in range(1, 6):
+        shown = round(rate, digits)
+        if intensity(shown) == intensity(rate) and (shown > 20) == (rate > 20):
+            return str(shown).removesuffix(".0")
+    return str(rate)
 
 
 def apportion(weights, total):
@@ -320,6 +337,10 @@ def evaluate(data):
             mean = (fast["total_calories"] + slow["total_calories"]) / (
                 fast["total_minutes"] + slow["total_minutes"])
             summary["mean_rate"] = round(mean, 4)
+            summary["intensity"] = intensity(mean)
+            summary["rate_text"] = rate_text(mean)
+            for row, name in zip(summary["breakdown"], DISPLAY):
+                row["display"] = name
             summary["density"] = ("Light", "Accessible", "Substantial", "Technical",
                                   "Dense", "Intensive")[sum(
                 mean >= threshold for threshold in (7.5, 12.5, 17.5, 22.5, 27.5))]

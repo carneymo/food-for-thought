@@ -1,6 +1,7 @@
 **Which train should wait?**
 
 # 300 cognitive calories
+### 21.7 cal/min · Very high intensity
 
 🟪🟦🟧🟧🟧 🟧🟧🟧🟧🟧 🟧🟧🟧🟥🟥\
 🟥🟥🟥🟥🟥 🟥🟥🟥🟥🟥 🟥🟥🟥🟥🟥
@@ -9,33 +10,29 @@
 
 **🟠 Decision** · Dispatch brief · 11–17 min · ~15% of the 2,000-calorie reference
 
-**Serving** — A dispatcher prepares one recommendation using the supplied timetables.
-
-**Sustained complex reasoning** — 12 min total · 95% of calories
-
-**Purpose** — Recommend whether to hold the last connecting train.
-
-**Why you might care** — A missed connection can strand passengers overnight.
-
-**Return** — Comparing two schedules is quick. Defending who should bear the delay takes most of the effort.
-
-**Purpose fit · Partial** — The schedules show the delay but omit the number of transferring passengers.
+A dispatcher prepares one recommendation using the supplied timetables. A missed connection can strand passengers overnight.
 
 ### Cognitive Nutrition Facts
 
-First insight in 2–3 min — a missed connection means an overnight wait · 0.4–0.6 × 30 min · Low friction
-
-| Primary cognitive demand | Calories | Share |
+| Where your effort goes | Calories | Share |
 |---|---:|---:|
-| 🟪 Orientation | 5 | 1% |
-| 🟦 Information consumption | 11 | 4% |
-| 🟩 Comprehension | 0 | 0% |
-| 🟧 Integration | 111 | 37% |
-| 🟥 Judgment | 173 | 58% |
+| 🟪 Getting oriented | 5 | 1% |
+| 🟦 Taking in information | 11 | 4% |
+| 🟩 Understanding | 0 | 0% |
+| 🟧 Connecting the dots | 111 | 37% |
+| 🟥 Evaluating & deciding | 173 | 58% |
 
-*Technical · ~22 cal/min · Estimated range 237–371 cognitive calories · 0% means no separate step.*
+**What drives the effort?** Comparing two schedules is quick. Defending who should bear the delay takes most of the effort. The transfer count is missing.
+
+### 🌱 Healthy habits
+
+**Facilitator** — Bring the transfer count to the discussion so the dispatcher can weigh how many people each option delays.
+
+*Estimated range 237–371 cognitive calories.*
 
 ---
+
+First insight in 2–3 min — a missed connection means an overnight wait · 0.4–0.6 × 30 min · Low friction
 
 For maintainers only. Exclude the inputs and exact totals from the default label.
 

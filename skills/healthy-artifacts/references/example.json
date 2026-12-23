@@ -1,0 +1,22 @@
+{
+  "reader":"Domain-familiar first-time reviewer",
+  "format":"Application","purpose":"Decision",
+  "inventory":{"observed":{"cards":12,"tabs":2},"unknown":["history access"]},
+  "representation":{"language":"2 technical nouns","density":"3 values per card","structure":"2 tabs","ambiguity":"4 badges omit the baseline","visual":"badge and legend in separate views","interaction":"one vote per card"},
+  "workflows":[
+    {"expected_counts":{"cards":12},"task":"Vote on all 12 cases","assessed_path":"Read rule and vote on all 12 cases","gaps":[],
+     "sections":[
+       {"title":"Learn the voting rule","units":[
+         {"name":"Rule","count":1,"inspected":1,"source":"observed","evidence":"rule panel",
+          "activities":[["orient",2,[2,1,1,1],"technical",2],["orient",3,[2,2,1,1],"legend",1]]}]},
+       {"title":"Routine cases","units":[
+         {"kind":"cards","name":"Standard","count":8,"inspected":3,"source":"derived","evidence":"12 total less 4 exceptions",
+          "sample_basis":"First, middle and last use the same comparison layout and rule.",
+          "activities":[["engage",3,[2,2,1,1],"compare",1],["engage",4,[2,1,1,1],"decide",1],["engage",1,[1,1,1,1],"record",1]]}]},
+       {"title":"Exceptions","units":[
+         {"kind":"cards","name":"Flagged","count":4,"inspected":4,"source":"observed","evidence":"flagged cards",
+          "activities":[["engage",3,[2,2,1,1],"compare",1],["reorient",3,[2,3,2,1],"revisit",1,"Return to legend to identify which baseline the badge refers to."],["engage",4,[3,2,2,1],"decide",1],["engage",1,[1,1,1,1],"record",1]]}]}
+     ]},
+    {"task":"Review history","assessed_path":"","gaps":["history tab unavailable"],"sections":[]}
+  ]
+}

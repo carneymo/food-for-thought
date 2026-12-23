@@ -22,26 +22,10 @@ Use the [calculator](../references/model.md) with numerical input. For example, 
 
 ## Default output
 
-**[Title] · [Author]**
+Follow label.md with both calories per 30 minutes and full-work calories prominent. State the rate and intensity immediately. Use the calculator’s 30-minute strip with the whole-book mix and a five-row cap. Composition covers the whole book. Include total words, reading time, words per half hour and calories per 1,000 words when supported. Omit daily percentages for multi-session reading. Keep continuity and resumption for detail on request or a specific habit about where to resume.
 
-# [serving headline] cognitive calories per 30 minutes
+### Chapter breakdown
 
-[Serving strip and key including any remainder]
+For each book include every assessed chapter in reading order with words, rounded time, one to four intensity squares in chat or bar in a PDF, cal/min and total calories. Use the [report script](../references/reading-reports.md) for consistent numbers and a common scale. Include substantive introductions and closings. Include a part overview when useful. Let the highlighted numbers identify the peaks without further narration. Explain a short, demanding ending if the reader must connect earlier stories. Never assume every conclusion is difficult. If only section boundaries are known, use those and state the limitation. If the evidence cannot support a breakdown, omit unsupported rows and state why. Respect explicit requests for a summary only.
 
-**[Type]** · [Reader and task] · [Approximate words per serving]
-
-**Whole work** — [Headline and range] · [Time range] · [30-minute equivalents]
-
-**Sustained complex reasoning** — [Average minutes per 30] · [Percentage of total calories]
-
-**Cognitive density** — [Calories per 1,000 words] · [Average cal/min]
-
-**Cognitive continuity** — [Rating and example]
-
-**Resumption effort** — [Rating, return interval and cue]
-
-**Return** — [What the reader can explain and whether the work supports it]
-
-**Where to stop** — [A useful boundary. Distinguish opening from average if material.]
-
-[One short line for composition by color and one for scope, exclusions and uncertainty. Do not use a daily capacity comparison for a multi-session reading.]
+Only generate a PDF on request. Return the file with a brief takeaway instead of duplicating the report in chat.

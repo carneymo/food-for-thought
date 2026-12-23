@@ -1,55 +1,57 @@
-# Default · one compact label per artifact
+# Compact assessment
 
-For long-form reading follow long-form.md instead. For substantial prose with a reliable count append the rounded label.calories_per_1000_words to the first insight line.
+Begin with the title. No process narration. Use the reader's requested task or the clearest primary action. Include the action in the title or summary so the number has a clear scope. Keep alternatives in diagnostics. Never total independent workflows. If several tasks are equally plausible and no headline is defensible, give one short estimate per task. Name partial coverage before any partial figure. For insufficient evidence leave the total unknown.
 
-Begin directly with the title and the calorie count in the largest heading. The first screen must work on its own. Use the format below, with one sentence per field. Keep prose under 85 words. Include exactly one compact table. Do not announce your process. No unsolicited critique, workflow questions or offer of more help.
+## Default order
 
-**[Artifact title]**
+**[Artifact title] · [Format] · [Purpose]**
 
-# [headline] cognitive calories
+# ~[headline] cognitive calories
+### [rate_text] cal/min · [intensity] intensity · ~[time]
 
-[Calculator strip, then a small scale key]
+[Copy label.strip.rows exactly, up to five rows, with Markdown hard breaks. No caption.]
 
-**[symbol] [purpose type]** · [format] · [time range] · [approximate share] of the 2,000-calorie reference
+[One short sentence about the task, only if the title needs context.]
 
-**Serving** — [Reader, task, quantity and stopping point. Exclude any costly next action.]
+### Effort by section
 
-**Sustained complex reasoning** — [label.complex_reasoning.display]
-
-**Purpose** — [Specific outcome of this artifact.]
-
-**Why you might care** — [How this helps this reader.]
-
-**Return** — [What the reader can now see or do and why it costs this much.]
-
-**Purpose fit · [status]** — [Evidence tied to the stated promise. Separate draft status and intentional scope limits from actual missing information.]
-
-[Applications only: **Adoption** — one material workflow finding and next step.]
+[Copy result.sections once, including its heading. Never append a color key, scale, correction or recap. Omit for a single section. No chart commentary.]
 
 ### Cognitive Nutrition Facts
 
-[First insight in time — substantive takeaway that advances this purpose] · [30-minute block equivalents] · [low/moderate/high presentation friction]
-
-| Primary cognitive demand | Calories | Share |
+| Where your effort goes | Calories | Share |
 |---|---:|---:|
-| 🟪 Orientation | [cal] | [%] |
-| 🟦 Information consumption | [cal] | [%] |
-| 🟩 Comprehension | [cal] | [%] |
-| 🟧 Integration | [cal] | [%] |
-| 🟥 Judgment | [cal] | [%] |
+| 🟦 Taking in information | | |
+| 🟩 Understanding | | |
+| 🟧 Connecting the dots | | |
+| 🟥 Evaluating & deciding | | |
 
-*[Density] · ~[mean] cal/min · Estimated range [low–high] cognitive calories*
+[One or two executive sentences interpreting the mix. No subheading. See guidance below.]
 
-Use the calculator's label. Always show the reasoning line on a full label, including zero. It sums all qualifying stretches, which may be separated. Use “Unknown” if the steps cannot be rated. Never infer this line from an older headline or composition percentages. The headline is for the whole stated task. When partial, name the measured scope beside it. If cost cannot be supported, say “Effort unknown” and omit unsupported fields and table. Leave the reader free to decide. For a time limit give the likely stopping point within the Return line. For a reference include a short lookup time only if supported. Name one useful fact at that point. When a primary activity has a zero share, append “0% means no separate step.” to the range line once. When a tiny nonzero allocation rounds to zero, use <1 for the affected cell instead. Use the same layout per item when asked for default previews. For a headline-only request stop before the table.
+### 🌱 Healthy habits
 
-## Display rules
+**[Role]** — [One repeatable practice.]
 
-Use color by default, including in a terminal unless the user or client indicates a limitation. Copy each row from `label.strip.rows` on its own line with Markdown hard breaks, outside code blocks. Add a small “1 square = 10 cognitive calories” key. Use the corresponding mark from `label.strip.marks` beside each activity in the table. The colored purpose icon is separate from the squares.
+Stop there. No inventory line, workflow table, phase or discernment subtotals, calorie key, overflow, range footer, half-hour blocks, daily percentages, ratings, limitations section or extra summary. Keep underlying coverage, assumptions, phase expenditure and alternative workflows available in diagnostics. Preserve essential uncertainty in a short scope phrase if necessary.
 
-On a monochrome request, missing emoji or reported display issues, use numeric style 1. Render the spaced shapes in a plain fenced block and use “1 mark = 10 cognitive calories”. Match the table symbols and omit the purpose emoji. For ASCII-only use style 2. Reuse the same estimates when switching. Do not claim to detect the reader’s font. For screen readers or a no-visuals request omit marks and retain labeled numbers.
+## Two visual encodings
 
-Use 15 marks per row unless a wide layout is known (30). Cap at 90 marks (900 calories), six rows of 15 or three rows of 30. When `extra_calories` is positive add “+N calories” beside the key. Above the cap the visible marks sample the whole mix proportionally. Keep the full headline and table. Below 10 calories omit the strip and key. If the calculator cannot run, allocate one mark per full 10 calories proportionally by largest remainder as described in the model. Never use the strip as evidence of sufficiency.
+Use the returned composition strip. About ten calories per square, rounded to the nearest square, at least one for positive effort. Three groups of five per row, five rows maximum. Above 750 calories all 75 squares represent the full mix proportionally. No key, overflow or explanation. Tiny shares may disappear from the strip. Preserve them in the table. For books use the 30-minute serving strip.
 
-## Detail only when requested
+Each section has its own Intensity column left of Cal/min. Below 12 use 🟦, 12 to under 16 use 🟩🟩, 16 through 20 use 🟨🟨🟨 and above 20 use 🟥🟥🟥🟥. No legend. Use plain band names for accessibility or style 2. Reserve continuous bars for PDFs. No inline PNG, text bars or HTML breaks.
 
-If asked for a breakdown, rationale or review, add the volume and competing purposes, assumed reader, subject complexity, first 30-minute milestone, core vs optional costs and any important evidence limits. Name the strongest sustained factor and the passage that drives it. Identify any distinct return pass. Show the ordered activity table (minutes, rate, calories and both scenario totals). If assessed, describe overlapping reasoning time separately. Zero means no phase was primarily spent on the activity. Explain necessary effort and avoidable friction. For a deeper review, price the requested tests separately from the read. If unspecified, choose a consequential case. For a recommendation on a whole proposal, also test the pivotal assumption and major exceptions. Do not include these details by default.
+## Interpret the mix
+
+Use the table vocabulary throughout: taking in information, understanding, connecting the dots, evaluating and deciding. Avoid comprehension, integration or judgment as synonyms. Explain which relationships the reader has to understand and what they must decide. Include the largest source of confusion if it changes how to approach the task. When useful, distinguish what familiarity could make easier from the judgment that remains. Never assume an expert's speed or promise savings. Aim for 40 words or fewer. Do not recite the percentages or the engine's reasoning.
+
+Example: “A reviewer has to follow each expense across accounts before deciding which balance is correct. Someone familiar with the rules may spend less time learning the terms, but still has to check each exception.”
+
+## Healthy habits
+
+Zero to three, usually one or two. Omit the heading when none help. A habit should transfer to another artifact of the same kind. Start with a recurring situation and a behavior someone can repeat. Keep it grounded in a real demand. An example may illustrate the habit briefly. Save specific edits, backlog items, section numbers, and detailed facilitation plans for an improvement request. Avoid generic wellness advice and forced role coverage.
+
+- Creator — For repeated decisions, let people focus on one case while keeping the comparison rule visible.
+- Participant — Before reviewing a batch, state what your vote commits you to in your own words.
+- Facilitator — Resolve shared ambiguities together before asking for independent decisions.
+
+Choose only practices supported by the material. Do not paste these by default. Use at most one short sentence per habit. Never evaluate whether the artifact is worth the reader's time.

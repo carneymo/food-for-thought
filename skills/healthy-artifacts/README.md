@@ -1,6 +1,6 @@
 # Cognitive Nutrition
 
-## Healthy Artifacts · 1.3.0
+## Healthy Artifacts · 1.5.0
 
 > Create a healthy, highly capable organization that can sustain exceptional performance over time, recognize when extraordinary effort is warranted, and deliberately recover afterward.
 
@@ -8,19 +8,27 @@ An eight-hour shift tells us little about the physical demands of a job. The sam
 
 Cognitive Nutrition is a way to discuss those demands. Healthy Artifacts is its first capability. It gives the recipient a practical answer to one question. **What could I understand in the next half hour, and what would it take out of me?**
 
+**Composition preview · 1.5.0** — The composition strip grows to five rows, then preserves the proportions of the whole task. Each section uses one to four colored squares for intensity. PDF reports retain continuous bars. Ask for assessment diagnostics JSON for all workflows, phases and ranges.
+
+Healthy Artifacts v1.5 shows total effort and intensity together. Ask “Where does the effort go?” for a plain-language breakdown, section ratings where useful and up to three healthy habits. For tools, compare independent workflows. Readers decide what deserves their time.
+
+## Chapter reports
+
+Ask “Compare these books chapter by chapter” or “Export this reading assessment as a PDF.” Bars show calories per minute on one shared scale. The full-book estimate appears alongside the cost per 30 minutes. PDF export needs Python and ReportLab. The text table uses only Python’s standard library.
+
 ## What changed in 1.3
 
 The label starts with the cost and states the exact task it covers. A reference can take a few seconds to use and much longer to read end to end. The first useful insight gets its own time. A 30-minute block is a comparison interval.
 
 The calculator now separates the kind of thinking from its difficulty. Matching a name to one row and reconciling conflicting rules both require integration, at different rates. The strongest sustained demand sets one of five difficulty levels. Consider interacting facts, context held across sections, reinterpretation and prerequisite knowledge. Each increase multiplies the base rate by another 1.5. This curve is experimental. A full read, a critical review and acting on a decision have separate costs.
 
-Purpose fit follows the author's stated outcome and exclusions. A proposal can support a useful discussion while a decision remains open. For shared tools the label includes a separate note on adoption.
+Detailed reasoning metrics remain available on request.
 
 ## Reading the label
 
 The headline is a rounded midpoint. **Sustained complex reasoning** adds up the minutes spent on complex or harder comprehension, integration and judgment. Its percentage describes their share of all calories. The minutes can occur in separate stretches and already count toward the total.
 
-Each colored square represents 10 cognitive calories. The table doubles as the key. Ask for “monochrome”, “ASCII” or “no visuals” if your client renders emoji poorly. Long strips stop at 900 calories (six standard rows or three wide rows) and show the remaining cost numerically. A five-row table divides that estimate among orientation, information consumption, comprehension, integration and judgment. Each minute counts once. The range stays visible. Ask for the detailed breakdown to see the activities, optional sections, overlapping demands when estimated and separate cost of critical review. Zero indicates that no phase was primarily spent on that activity.
+The nutrition table gives percentages, including small shares that round away in the strip. Section rates use blue for low, green for moderate, yellow for high and red for extreme intensity. Ask for plain text to replace icons with names.
 
 The same label applies to human-written and AI-generated documents, including PRDs, designs, PDFs, Markdown, reports and presentations. It estimates the effort of the reader's task. Use the available content to choose a path through a spreadsheet or interactive application.
 
