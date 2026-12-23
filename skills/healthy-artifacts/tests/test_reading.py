@@ -42,7 +42,7 @@ class ReadingTests(unittest.TestCase):
         with contextlib.redirect_stdout(text):
             markdown([book], True)
         self.assertIn(r"A \| B", text.getvalue())
-        self.assertIn("**High 22.5**", text.getvalue())
+        self.assertIn("Extreme | **22.5**", text.getvalue())
         self.assertNotIn("###.", text.getvalue())
 
     def test_scale_across_books(self):

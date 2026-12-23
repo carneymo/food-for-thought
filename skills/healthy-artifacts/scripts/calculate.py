@@ -66,7 +66,7 @@ def intensity(rate):
 def rate_text(rate):
     for digits in range(1, 6):
         shown = round(rate, digits)
-        if intensity(shown) == intensity(rate):
+        if intensity(shown) == intensity(rate) and (shown > 20) == (rate > 20):
             return str(shown).removesuffix(".0")
     return str(rate)
 

@@ -8,7 +8,7 @@ An eight-hour shift tells us little about the physical demands of a job. The sam
 
 Cognitive Nutrition is a way to discuss those demands. Healthy Artifacts is its first capability. It gives the recipient a practical answer to one question. **What could I understand in the next half hour, and what would it take out of me?**
 
-**Composition preview · 1.5.0** — Twenty squares show the share of effort by activity. Each section has one square for intensity. PDF reports retain continuous bars. Ask for assessment diagnostics JSON for all workflows, phases and ranges.
+**Composition preview · 1.5.0** — The composition strip grows to five rows, then preserves the proportions of the whole task. Each section uses one to four colored squares for intensity. PDF reports retain continuous bars. Ask for assessment diagnostics JSON for all workflows, phases and ranges.
 
 Healthy Artifacts v1.5 shows total effort and intensity together. Ask “Where does the effort go?” for a plain-language breakdown, section ratings where useful and up to three healthy habits. For tools, compare independent workflows. Readers decide what deserves their time.
 

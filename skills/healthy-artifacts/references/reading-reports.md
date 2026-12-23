@@ -25,7 +25,7 @@ Add another book object to compare. Steps use the numeric model from references/
 
 ## Render from the skill directory
 
-- Default: `python3 scripts/reading.py input.json`. Use the chapter table with one intensity square beside each rate. For accessible text add --ascii. Never render images inline.
+- Default: `python3 scripts/reading.py input.json`. Use the chapter table with an Intensity column of one to four squares per rate. For accessible text add --ascii. Never render images inline.
 - On request: `python3 scripts/reading.py input.json --pdf reading-report.pdf`. ReportLab is optional for text and required for PDF. If missing, use an available local ReportLab installation or install reportlab with pip when permitted. If unavailable, give the text report and state the export limitation. Use readable short labels that fit the font. If the script reports missing characters, use a suitable local font or a faithful transliteration and disclose any change.
 - Reuse the same input for both outputs. If only rounded summaries remain, reassess from source or explain which data is missing. Never backfill chapters with a uniform rate. Section totals can differ from the whole because they round separately and include tagged setup.
 - Check the PDF for clipping, unsupported glyphs, missing chapters and consistency with the original assessment. Deliver the generated PDF in the client's downloadable output location. Keep inputs private.

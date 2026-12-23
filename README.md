@@ -9,7 +9,7 @@ We've made information extraordinarily easy to produce. How hard is it to digest
 
 [**Cognitive Nutrition**](docs/philosophy.md) explores how people absorb information, exercise judgment and sustain demanding work. Its first practical application is [Healthy Artifacts](skills/healthy-artifacts/README.md), a Claude skill that helps readers decide where to spend their attention.
 
-**Composition preview · 1.5.0** — Twenty squares show the share of effort by activity. Each section has one square for intensity. PDF reports retain continuous bars. Ask for assessment diagnostics JSON for all workflows, phases and ranges.
+**Composition preview · 1.5.0** — The composition strip grows to five rows, then preserves the proportions of the whole task. Each section uses one to four colored squares for intensity. PDF reports retain continuous bars. Ask for assessment diagnostics JSON for all workflows, phases and ranges.
 
 Healthy Artifacts v1.5 shows total effort and intensity together. Ask “Where does the effort go?” for a plain-language breakdown, section ratings where useful and up to three healthy habits. For tools, compare independent workflows. Readers decide what deserves their time.
 

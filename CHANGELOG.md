@@ -2,7 +2,7 @@
 
 ## Healthy Artifacts v1.5.0
 
-- Use proportional composition squares, four intensity bands, human-readable times and transferable habits. Reserve continuous bars for PDFs. Keep phase costs, alternative workflows and ranges in diagnostics.
+- Cap proportional composition at five rows and show four intensity bands with one to four squares, human-readable times and transferable habits. Reserve continuous bars for PDFs. Keep phase costs, alternative workflows and ranges in diagnostics.
 
 - Inventory static materials, separate engagement phases from activities and report coverage per workflow. Estimate recurring units from evidence, with optional local JSON diagnostics and repeatability checks.
 

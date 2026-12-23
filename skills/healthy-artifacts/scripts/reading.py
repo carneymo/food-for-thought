@@ -27,7 +27,7 @@ def measure(chapter):
         raise ValueError("Chapter words must be a nonnegative integer or null.")
     return dict(title=clean(chapter["title"]), words=words,
                 minutes=time_for(out),
-                rate=out["label"]["mean_rate"], calories=out["label"]["headline"],
+                rate=out["label"]["mean_rate"], text=out["label"]["rate_text"], calories=out["label"]["headline"],
                 cost=sum(out[x]["total_calories"] for x in ("shorter", "longer")) / 2)
 
 

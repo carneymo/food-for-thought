@@ -9,13 +9,13 @@ Begin with the title. No process narration. Use the reader's requested task or t
 # ~[headline] cognitive calories
 ### [rate_text] cal/min · [intensity] intensity · ~[time]
 
-[Copy label.strip.rows on two lines with Markdown hard breaks. No caption.]
+[Copy label.strip.rows exactly, up to five rows, with Markdown hard breaks. No caption.]
 
 [One short sentence about the task, only if the title needs context.]
 
 ### Effort by section
 
-[Copy result.sections once, including its heading and intensity key. Omit for a single section. No chart commentary.]
+[Copy result.sections once, including its heading. Never append a color key, scale, correction or recap. Omit for a single section. No chart commentary.]
 
 ### Cognitive Nutrition Facts
 
@@ -36,13 +36,13 @@ Stop there. No inventory line, workflow table, phase or discernment subtotals, c
 
 ## Two visual encodings
 
-The top 20 squares represent shares of total effort. Each row contains two groups of five. Use the largest remainder allocation from the calculator, never a fixed calorie count per square. A small share may round to zero squares. Preserve exact displayed percentages in the facts table, including <1% for nonzero shares below display precision. Do not narrate the rounding.
+Use the returned composition strip. About ten calories per square, rounded to the nearest square, at least one for positive effort. Three groups of five per row, five rows maximum. Above 750 calories all 75 squares represent the full mix proportionally. No key, overflow or explanation. Tiny shares may disappear from the strip. Preserve them in the table. For books use the 30-minute serving strip.
 
-For sections, show a single intensity square beside the numeric rate. 🟦 Low below 12, 🟩 Moderate from 12, 🟨 High from 16, 🟥 Extreme from 25 cal/min. Leave the colors next to the section key, separate from the composition strip. Use result.time, never decimal minutes. Rates can retain decimals. Bold peak rate and largest total independently. No inline PNG, image links, text bars or literal HTML breaks. Graphical bars belong in requested PDFs only. For monochrome, accessibility, or unsupported emoji use style 2, plain band names and numbers, no squares.
+Each section has its own Intensity column left of Cal/min. Below 12 use 🟦, 12 to under 16 use 🟩🟩, 16 through 20 use 🟨🟨🟨 and above 20 use 🟥🟥🟥🟥. No legend. Use plain band names for accessibility or style 2. Reserve continuous bars for PDFs. No inline PNG, text bars or HTML breaks.
 
 ## Interpret the mix
 
-Explain which relationships the reader has to understand and what they must decide. Include the largest source of confusion if it changes how to approach the task. When useful, distinguish what familiarity could make easier from the judgment that remains. Never assume an expert's speed or promise savings. Aim for 40 words or fewer. Do not recite the percentages or the engine's reasoning.
+Use the table vocabulary throughout: taking in information, understanding, connecting the dots, evaluating and deciding. Avoid comprehension, integration or judgment as synonyms. Explain which relationships the reader has to understand and what they must decide. Include the largest source of confusion if it changes how to approach the task. When useful, distinguish what familiarity could make easier from the judgment that remains. Never assume an expert's speed or promise savings. Aim for 40 words or fewer. Do not recite the percentages or the engine's reasoning.
 
 Example: “A reviewer has to follow each expense across accounts before deciding which balance is correct. Someone familiar with the rules may spend less time learning the terms, but still has to check each exception.”
 
@@ -52,6 +52,6 @@ Zero to three, usually one or two. Omit the heading when none help. A habit shou
 
 - Creator — For repeated decisions, let people focus on one case while keeping the comparison rule visible.
 - Participant — Before reviewing a batch, state what your vote commits you to in your own words.
-- Facilitator — Resolve shared ambiguities together before asking for independent judgments.
+- Facilitator — Resolve shared ambiguities together before asking for independent decisions.
 
 Choose only practices supported by the material. Do not paste these by default. Use at most one short sentence per habit. Never evaluate whether the artifact is worth the reader's time.

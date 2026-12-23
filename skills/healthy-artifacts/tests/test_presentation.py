@@ -27,18 +27,19 @@ class Compact(unittest.TestCase):
 
     def test_strip(self):
         for scale in (1, 1000):
-            label = dict(rate_text="18.1",breakdown=[dict(calories=v*scale) for v in (19,811,687,693)])
+            label = dict(rate_text="18.1",headline=2210*scale,breakdown=[dict(calories=v*scale) for v in (19,811,687,693)])
             public_label(label)
-            self.assertEqual(label["strip"]["counts"],[0,8,6,6])
-            self.assertEqual(len(label["strip"]["rows"]),2)
+            self.assertEqual(label["strip"]["counts"],[1,28,23,23])
+            self.assertEqual(len(label["strip"]["rows"]),5)
             self.assertNotIn("extra_calories",label["strip"])
             self.assertEqual(label["intensity"],"High")
 
     def test_bands(self):
-        for rate, mark in [(11.9,"🟦"),(12,"🟩"),(16,"🟨"),(25,"🟥")]:
+        for rate, mark in [(11.9,"🟦"),(12,"🟩🟩"),(15.9,"🟩🟩"),(16,"🟨🟨🟨"),(20,"🟨🟨🟨"),(20.1,"🟥🟥🟥🟥")]:
             self.assertEqual(band(rate)[0],mark)
         section=self.report["results"][0]["sections"]
-        self.assertIn("🟨 High",section)
+        self.assertIn("| Intensity | Cal/min |",section)
+        self.assertNotIn("🟦 Low",section)
         self.assertNotIn(".png",section)
 
     def test_no_color(self):
@@ -46,3 +47,18 @@ class Compact(unittest.TestCase):
         result=assess(dict(data,style=2))["results"][0]
         self.assertFalse(result["priced"]["label"]["strip"]["rows"])
         self.assertNotIn("🟨",result["sections"])
+
+    def test_size_and_cap(self):
+        for cost, size in [(3,1),(50,5),(150,15),(155,16),(300,30),(750,75),(751,75),(9000,75)]:
+            label = dict(rate_text="10",headline=cost,breakdown=[dict(calories=v) for v in [cost,0,0,0]])
+            public_label(label)
+            rows = label["strip"]["rows"]
+            self.assertEqual("".join(rows).replace(" ",""), "🟦"*size)
+            self.assertTrue(all(len(r.replace(" ",""))<=15 for r in rows))
+
+    def test_book_strip_uses_serving(self):
+        label = dict(rate_text="10", headline=3000,long_form={"headline":300},
+                     breakdown=[dict(calories=v) for v in [0,1500,0,1500]])
+        public_label(label)
+        self.assertEqual(label["long_form"]["strip"]["counts"],[0,15,0,15])
+        self.assertEqual(sum(label["strip"]["counts"]),75)
