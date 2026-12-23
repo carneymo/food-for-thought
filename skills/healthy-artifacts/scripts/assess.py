@@ -3,8 +3,7 @@ import json
 import sys
 from calculate import evaluate
 from sections import breakdown
-from presentation import table, time_for, duration, chart
-from pathlib import Path
+from presentation import table, time_for, duration, public_label
 
 PHASES = ('orient','engage','reorient','resume')
 FACTORS = ('language','density','structure','ambiguity','visual','interaction')
@@ -116,11 +115,12 @@ def workflow(w,style=0):
         return out
     required(present(w['assessed_path']), 'Name the exact priced path.')
     total,rows=breakdown({'sections':groups}, return_rows=True)
-    section_text=table(rows,'Effort by section',total=total)
+    section_text=table(rows,'Effort by section',total=total,plain=bool(style))
     steps=[step for g in groups for step in g['steps']]
     if style:
         total=evaluate(dict(steps=steps,style=style))
     phase_view(total,phases,repairs)
+    public_label(total["label"],style)
     if status=='Partial':
         section_text=section_text.replace('**Total**','**Assessed portion**')
     out.update(assessed_path=w['assessed_path'],priced=total,calculator_steps=steps,
@@ -145,32 +145,12 @@ def assess(data):
             required(any(w.get('expected_counts',{}).get(name)==number for w in tasks),
                      'Account for observed '+name+' in expected_counts, including inaccessible work.')
     results=[workflow(w,data.get('style',0)) for w in tasks]
-    return dict(engine='1.5.0-discernment',inputs=data,results=results)
-
-
-def charts(report, directory):
-    directory.mkdir(parents=True, exist_ok=True)
-    for i, result in enumerate(report["results"], 1):
-        if not result.get("sections"):
-            continue
-        title = "Effort by section" + (" · partial" if result["coverage"] == "Partial" else "")
-        dest = directory / f"effort-{i}.png"
-        try:
-            chart(result["section_rows"], dest, title, total=result["priced"])
-            result["chart"] = str(dest)
-        except (ImportError, OSError, ValueError) as error:
-            result["chart_error"] = str(error)
+    return dict(engine='1.5.0-composition',inputs=data,results=results)
 
 
 if __name__=='__main__':
-    import argparse
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--charts", type=Path)
-    args = parser.parse_args()
     try:
         report = assess(json.load(sys.stdin))
-        if args.charts:
-            charts(report, args.charts)
         print(json.dumps(report,ensure_ascii=False,allow_nan=False,indent=2))
     except (ValueError,KeyError,IndexError,TypeError,OverflowError) as exc:
         sys.exit('Check assessment inputs: '+str(exc))

@@ -2,11 +2,9 @@
 
 How much attention will this take, and where will it go?
 
-**Compact preview · 1.5.0** — Plan with rounded times. On image-capable clients the skill can render intensity charts using local Pillow and DejaVu Sans or Liberation Sans. Numeric tables highlight the same peaks elsewhere.
+**Composition preview · 1.5.0** — Twenty squares show the share of effort by activity. Each section has one square for intensity. PDF reports retain continuous bars. Ask for assessment diagnostics JSON for all workflows, phases and ranges.
 
-**Assessment** — Start with “Assess the full artifact. Show coverage for each workflow.” Ask “Export the assessment diagnostics JSON” to check the inventory and replay the estimate. A partial estimate covers only the named portion. Getting oriented and repairing a misunderstanding both count inside the total. Duration anchors remain experimental.
-
-Healthy Artifacts v1.5 shows total effort and intensity together. Ask “Where does the effort go?” for a plain-language breakdown, section bars where useful and up to three healthy habits. For tools, compare independent workflows. Readers decide what deserves their time.
+Healthy Artifacts v1.5 shows total effort and intensity together. Ask “Where does the effort go?” for a plain-language breakdown, section ratings where useful and up to three healthy habits. For tools, compare independent workflows. Readers decide what deserves their time.
 
 Attach a document and ask Healthy Artifacts for a Cognitive Nutrition Label.
 

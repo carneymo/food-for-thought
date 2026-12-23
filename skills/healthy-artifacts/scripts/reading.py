@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 from calculate import evaluate, display_number
-from presentation import duration, time_for, table, chart
+from presentation import duration, time_for, table, public_label
 
 FIELDS = ("Summary", "What drives the effort?", "Creator", "Participant", "Facilitator")
 
@@ -61,6 +61,7 @@ def assess(book):
         phase_view(out, phases, [[] for _ in phases])
         label["phases"] = out["phases"]
         label["long_form"]["strip"]["marks"] = label["long_form"]["strip"]["marks"][1:]
+    public_label(label)
     parts = []
     if "parts" in book:
         start = 0
@@ -107,32 +108,27 @@ def peaks(rows):
 def facts(b):
     s, l = b["serving"], b["label"]
     normalized = l.get("calories_per_1000_words")
-    phase_lines = [(name, f'{duration(v["minutes"])} / {v["calories"]:.0f} cal (included)')
-                   for name,v in zip(("Getting oriented","Working","Reorienting","Resuming"),
-                                     l.get("phases",{}).values()) if v["minutes"] and name != "Working"]
-    return phase_lines + [
+    return [
         ("Assessed portion" if b["coverage"] == "Partial" else "Full read", f'{count(s["words"])} words  /  ~{b["time"]}'),
         ("Typical half hour", f'{count(s["words_per_30"])} words  /  {l["mean_rate"]:.1f} cal per min' +
          (f'  /  {display_number(normalized)} cal per 1,000 words' if normalized else "")),
     ]
 
 
-def markdown(books, ascii_only=False, charts=None):
-    scale = scale_for(books)
-    for index, b in enumerate(books, 1):
+def markdown(books, ascii_only=False):
+    for b in books:
         label = b["label"]
         print("\n##", b["title"], "·", b["author"])
-        print("Coverage ·", b["coverage"])
+        if b["coverage"] == "Partial":
+            print("Partial ·", b["scope"])
         unit = "assessed portion" if b["coverage"] == "Partial" else "whole work"
         print(f'\n# {count(b["serving"]["headline"])} cal per 30 min · {count(label["headline"])} cal for the {unit}')
         print(f'### {label["rate_text"]} cal/min · {label["intensity"]} intensity\n')
         strip = b["serving"]["strip"]
         if not ascii_only:
-            print("  \n".join(strip["rows"]))
-            extra = strip["extra_calories"]
-            print("\n1 square = 10 calories" + (f" · +{extra} calories" if extra else "") + "\n")
+            print("  \n".join(strip["rows"]), "\n")
         details = dict(b["details"])
-        print(details.get("Summary", ""), b["scope"], "\n")
+        print(details.get("Summary", ""), "\n")
         for key, value in facts(b):
             print(f"**{key}** — {value}\n")
         print("### Cognitive Nutrition Facts\n\n| Where your effort goes (assessed scope) | Calories | Share |")
@@ -141,20 +137,11 @@ def markdown(books, ascii_only=False, charts=None):
             pct = "<1" if r["present"] and not r["percent"] else r["percent"]
             print("|", "" if ascii_only else mark, r["display"], "|", count(r["calories"]), "|", str(pct)+"% |")
         if "What drives the effort?" in details:
-            print("\n**What drives the effort?**", details["What drives the effort?"], "\n")
+            print("\n", details["What drives the effort?"], "\n")
         for title, rows in [("Parts", b["parts"]), ("Chapters", b["rows"])]:
             if not rows:
                 continue
-            if charts and not ascii_only:
-                try:
-                    charts.mkdir(parents=True, exist_ok=True)
-                    dest = charts / f"{title.lower()}-{index}.png"
-                    chart(rows, dest, title, scale, words=True)
-                    print(f"![{title}]({dest})")
-                    continue
-                except (ImportError, OSError, ValueError):
-                    pass
-            print(table(rows, title, words=True))
+            print(table(rows, title, words=True, plain=ascii_only))
         habits = [(k, v) for k, v in b["details"] if k in FIELDS[2:]]
         if habits:
             print("\n### Healthy habits\n")
@@ -166,7 +153,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("input", type=Path)
     parser.add_argument("--pdf", type=Path)
-    parser.add_argument("--charts", type=Path)
     parser.add_argument("--ascii", action="store_true")
     args = parser.parse_args()
     try:
@@ -179,6 +165,6 @@ if __name__ == "__main__":
             from reading_pdf import render
             render(items, args.pdf)
         else:
-            markdown(items, args.ascii, args.charts)
+            markdown(items, args.ascii)
     except (ValueError, KeyError, IndexError, TypeError, OSError, ImportError) as exc:
         sys.exit(f"Reading report: {exc}")

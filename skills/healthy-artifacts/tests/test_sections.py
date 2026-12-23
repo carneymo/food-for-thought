@@ -15,7 +15,7 @@ class Sections(unittest.TestCase):
         result, text = breakdown({"sections": self.groups}, True)
         self.assertEqual(result["label"]["headline"], 137)
         self.assertAlmostEqual(result["label"]["mean_rate"], 137/13, places=4)
-        for item in ("**27**", "**83**", "10 min", "2 min"):
+        for item in ("**Extreme 27**", "**83**", "10 min", "2 min"):
             self.assertIn(item, text)
 
     def test_workflow_scope(self):

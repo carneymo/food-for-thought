@@ -34,7 +34,7 @@ def breakdown(data, ascii_only=False, *, return_rows=False):
     if return_rows:
         return total, rows
     title = "Effort by workflow" if workflow else "Effort by section"
-    text = table(rows, title, "Workflow" if workflow else "Section", total=None if workflow else total)
+    text = table(rows, title, "Workflow" if workflow else "Section", total=None if workflow else total, plain=ascii_only)
     if workflow:
         text += "\n\nHeadline covers " + rows[index]["title"] + " only."
     return total, text

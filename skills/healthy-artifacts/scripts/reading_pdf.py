@@ -74,9 +74,7 @@ class Report:
         pitch = min(9.3, 501 / max(1, len(marks)))
         for i, mark in enumerate(marks):
             self.box(55+i*pitch, y+66, pitch*.81, 12, COLORS[5-len(strip["marks"])+strip["marks"].index(mark)], 1)
-        extra = strip["extra_calories"]
-        key = "30-minute serving    /    10 calories per square"
-        self.text(55, y+98, key + (f"    /    +{extra:,} calories" if extra else ""), 9, PAPER)
+        self.text(55, y+98, "Share of reading effort", 9, PAPER)
 
     def overview(self, items):
         if len({len(b["label"]["breakdown"]) for b in items}) != 1:

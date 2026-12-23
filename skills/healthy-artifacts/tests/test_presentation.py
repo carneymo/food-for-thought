@@ -1,14 +1,12 @@
-import importlib.util
 import json
 import sys
-import tempfile
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
-from presentation import duration
-from assess import assess, charts
+from presentation import duration, band, public_label
+from assess import assess
 
 
 class Compact(unittest.TestCase):
@@ -27,15 +25,24 @@ class Compact(unittest.TestCase):
         self.assertIn('range',result['priced']['label'])
         self.assertNotIn('–',result['time'])
 
-    @unittest.skipUnless(importlib.util.find_spec('PIL'),'Pillow optional')
-    def test_png(self):
-        from PIL import Image
-        result = self.report['results'][0]
-        with tempfile.TemporaryDirectory() as d:
-            charts(self.report,Path(d))
-            if 'chart_error' in result and 'font' in result['chart_error']:
-                self.skipTest('No matching local fonts')
-            with Image.open(result['chart']) as img:
-                self.assertEqual(img.format,'PNG')
-                self.assertIn((173,66,20),[rgb for _, rgb in img.getcolors(100000)])
-            self.assertNotIn('chart',self.report['results'][1])
+    def test_strip(self):
+        for scale in (1, 1000):
+            label = dict(rate_text="18.1",breakdown=[dict(calories=v*scale) for v in (19,811,687,693)])
+            public_label(label)
+            self.assertEqual(label["strip"]["counts"],[0,8,6,6])
+            self.assertEqual(len(label["strip"]["rows"]),2)
+            self.assertNotIn("extra_calories",label["strip"])
+            self.assertEqual(label["intensity"],"High")
+
+    def test_bands(self):
+        for rate, mark in [(11.9,"🟦"),(12,"🟩"),(16,"🟨"),(25,"🟥")]:
+            self.assertEqual(band(rate)[0],mark)
+        section=self.report["results"][0]["sections"]
+        self.assertIn("🟨 High",section)
+        self.assertNotIn(".png",section)
+
+    def test_no_color(self):
+        data=self.report["inputs"]
+        result=assess(dict(data,style=2))["results"][0]
+        self.assertFalse(result["priced"]["label"]["strip"]["rows"])
+        self.assertNotIn("🟨",result["sections"])
